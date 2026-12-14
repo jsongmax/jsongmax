@@ -54,22 +54,22 @@
   <rect x="4" y="6" width="452" height="308" rx="16" fill="url(#ad-panel)" stroke="#1E3A5F" stroke-width="1.2"/>
   <rect x="24" y="6" width="90" height="2.6" rx="1.3" fill="#00ADD8"/>
   <text x="24" y="34" fill="#38BDF8" font-size="10" font-weight="700" letter-spacing="1.0" class="mono">LANGUAGES · 常用语言占比</text>
-  <text x="434" y="34" text-anchor="end" fill="#94A3B8" font-size="10" font-weight="600" class="mono">6.31 MB ORIGINAL</text>
+  <text x="434" y="34" text-anchor="end" fill="#94A3B8" font-size="10" font-weight="600" class="mono">6.4 MB ORIGINAL</text>
   <line x1="24" y1="48" x2="434" y2="48" stroke="#162542" stroke-width="1"/>
 
   <!-- Orbital Ring Donut -->
   <g>
     <circle cx="116" cy="176" r="78" fill="none" stroke="#38BDF8" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="12 10 3 10" class="donut-orbit"/>
     <circle cx="116" cy="176" r="60" fill="none" stroke="#0F1C33" stroke-width="13"/>
-    <circle cx="116" cy="176" r="60" fill="none" stroke="#00ADD8" stroke-width="13" stroke-dasharray="142.1 234.8" stroke-dashoffset="0.0" stroke-linecap="butt" transform="rotate(-90 116 176)"/>
-      <circle cx="116" cy="176" r="60" fill="none" stroke="#38BDF8" stroke-width="13" stroke-dasharray="114.2 262.7" stroke-dashoffset="-145.1" stroke-linecap="butt" transform="rotate(-90 116 176)"/>
-      <circle cx="116" cy="176" r="60" fill="none" stroke="#34D399" stroke-width="13" stroke-dasharray="38.8 338.1" stroke-dashoffset="-262.4" stroke-linecap="butt" transform="rotate(-90 116 176)"/>
-      <circle cx="116" cy="176" r="60" fill="none" stroke="#FACC15" stroke-width="13" stroke-dasharray="36.2 340.8" stroke-dashoffset="-304.2" stroke-linecap="butt" transform="rotate(-90 116 176)"/>
-      <circle cx="116" cy="176" r="60" fill="none" stroke="#C084FC" stroke-width="13" stroke-dasharray="18.9 358.1" stroke-dashoffset="-343.4" stroke-linecap="butt" transform="rotate(-90 116 176)"/>
+    <circle cx="116" cy="176" r="60" fill="none" stroke="#00ADD8" stroke-width="13" stroke-dasharray="140.3 236.7" stroke-dashoffset="0.0" stroke-linecap="butt" transform="rotate(-90 116 176)"/>
+      <circle cx="116" cy="176" r="60" fill="none" stroke="#38BDF8" stroke-width="13" stroke-dasharray="112.7 264.3" stroke-dashoffset="-143.3" stroke-linecap="butt" transform="rotate(-90 116 176)"/>
+      <circle cx="116" cy="176" r="60" fill="none" stroke="#FACC15" stroke-width="13" stroke-dasharray="40.7 336.3" stroke-dashoffset="-259.0" stroke-linecap="butt" transform="rotate(-90 116 176)"/>
+      <circle cx="116" cy="176" r="60" fill="none" stroke="#34D399" stroke-width="13" stroke-dasharray="38.1 338.9" stroke-dashoffset="-302.7" stroke-linecap="butt" transform="rotate(-90 116 176)"/>
+      <circle cx="116" cy="176" r="60" fill="none" stroke="#C084FC" stroke-width="13" stroke-dasharray="18.5 358.5" stroke-dashoffset="-343.8" stroke-linecap="butt" transform="rotate(-90 116 176)"/>
       <circle cx="116" cy="176" r="60" fill="none" stroke="#FB923C" stroke-width="13" stroke-dasharray="3.0 374.0" stroke-dashoffset="-365.3" stroke-linecap="butt" transform="rotate(-90 116 176)"/>
       <circle cx="116" cy="176" r="60" fill="none" stroke="#64748B" stroke-width="13" stroke-dasharray="2.7 374.3" stroke-dashoffset="-371.3" stroke-linecap="butt" transform="rotate(-90 116 176)"/>
     <circle cx="116" cy="176" r="44" fill="#060C1A" stroke="#1E3A5F" stroke-width="1"/>
-    <text x="116" y="170" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="800" class="mono">69.6%</text>
+    <text x="116" y="170" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="800" class="mono">68.7%</text>
     <text x="116" y="187" text-anchor="middle" fill="#38BDF8" font-size="9.5" font-weight="700" class="mono">GO + TS CORE</text>
   </g>
 
@@ -78,37 +78,37 @@
       <g transform="translate(216, 76)">
         <circle cx="5" cy="5" r="4" fill="#00ADD8"/>
         <text x="16" y="9" fill="#E2E8F0" font-size="11.5" font-weight="600" class="mono">Go</text>
-        <text x="210" y="9" text-anchor="end" fill="#00ADD8" font-size="11.5" font-weight="700" class="mono">38.5%</text>
+        <text x="210" y="9" text-anchor="end" fill="#00ADD8" font-size="11.5" font-weight="700" class="mono">38%</text>
         <rect x="0" y="16" width="210" height="6" rx="3" fill="#0F1C33"/>
-        <rect x="0" y="16" width="169" height="6" rx="3" fill="#00ADD8"/>
+        <rect x="0" y="16" width="167" height="6" rx="3" fill="#00ADD8"/>
       </g>
       <g transform="translate(216, 112)">
         <circle cx="5" cy="5" r="4" fill="#38BDF8"/>
         <text x="16" y="9" fill="#E2E8F0" font-size="11.5" font-weight="600" class="mono">TypeScript</text>
-        <text x="210" y="9" text-anchor="end" fill="#38BDF8" font-size="11.5" font-weight="700" class="mono">31.1%</text>
+        <text x="210" y="9" text-anchor="end" fill="#38BDF8" font-size="11.5" font-weight="700" class="mono">30.7%</text>
         <rect x="0" y="16" width="210" height="6" rx="3" fill="#0F1C33"/>
-        <rect x="0" y="16" width="137" height="6" rx="3" fill="#38BDF8"/>
+        <rect x="0" y="16" width="135" height="6" rx="3" fill="#38BDF8"/>
       </g>
       <g transform="translate(216, 148)">
-        <circle cx="5" cy="5" r="4" fill="#34D399"/>
-        <text x="16" y="9" fill="#E2E8F0" font-size="11.5" font-weight="600" class="mono">Vue</text>
-        <text x="210" y="9" text-anchor="end" fill="#34D399" font-size="11.5" font-weight="700" class="mono">11.1%</text>
-        <rect x="0" y="16" width="210" height="6" rx="3" fill="#0F1C33"/>
-        <rect x="0" y="16" width="49" height="6" rx="3" fill="#34D399"/>
-      </g>
-      <g transform="translate(216, 184)">
         <circle cx="5" cy="5" r="4" fill="#FACC15"/>
         <text x="16" y="9" fill="#E2E8F0" font-size="11.5" font-weight="600" class="mono">JavaScript</text>
-        <text x="210" y="9" text-anchor="end" fill="#FACC15" font-size="11.5" font-weight="700" class="mono">10.4%</text>
+        <text x="210" y="9" text-anchor="end" fill="#FACC15" font-size="11.5" font-weight="700" class="mono">11.6%</text>
         <rect x="0" y="16" width="210" height="6" rx="3" fill="#0F1C33"/>
-        <rect x="0" y="16" width="46" height="6" rx="3" fill="#FACC15"/>
+        <rect x="0" y="16" width="51" height="6" rx="3" fill="#FACC15"/>
+      </g>
+      <g transform="translate(216, 184)">
+        <circle cx="5" cy="5" r="4" fill="#34D399"/>
+        <text x="16" y="9" fill="#E2E8F0" font-size="11.5" font-weight="600" class="mono">Vue</text>
+        <text x="210" y="9" text-anchor="end" fill="#34D399" font-size="11.5" font-weight="700" class="mono">10.9%</text>
+        <rect x="0" y="16" width="210" height="6" rx="3" fill="#0F1C33"/>
+        <rect x="0" y="16" width="48" height="6" rx="3" fill="#34D399"/>
       </g>
       <g transform="translate(216, 220)">
         <circle cx="5" cy="5" r="4" fill="#C084FC"/>
         <text x="16" y="9" fill="#E2E8F0" font-size="11.5" font-weight="600" class="mono">CSS</text>
-        <text x="210" y="9" text-anchor="end" fill="#C084FC" font-size="11.5" font-weight="700" class="mono">5.8%</text>
+        <text x="210" y="9" text-anchor="end" fill="#C084FC" font-size="11.5" font-weight="700" class="mono">5.7%</text>
         <rect x="0" y="16" width="210" height="6" rx="3" fill="#0F1C33"/>
-        <rect x="0" y="16" width="26" height="6" rx="3" fill="#C084FC"/>
+        <rect x="0" y="16" width="25" height="6" rx="3" fill="#C084FC"/>
       </g>
       <g transform="translate(216, 256)">
         <circle cx="5" cy="5" r="4" fill="#FB923C"/>
@@ -125,7 +125,7 @@
   <rect x="470" y="6" width="526" height="308" rx="16" fill="url(#ad-panel)" stroke="#1E3A5F" stroke-width="1.2"/>
   <rect x="492" y="6" width="90" height="2.6" rx="1.3" fill="#10B981"/>
   <text x="492" y="34" fill="#34D399" font-size="10" font-weight="700" letter-spacing="1.0" class="mono">CONTRIBUTIONS · 近一年提交记录</text>
-  <text x="976" y="34" text-anchor="end" fill="#E2E8F0" font-size="10.5" font-weight="700" class="mono">226 COMMITS · 48D</text>
+  <text x="976" y="34" text-anchor="end" fill="#E2E8F0" font-size="10.5" font-weight="700" class="mono">227 COMMITS · 48D</text>
   <line x1="492" y1="48" x2="976" y2="48" stroke="#162542" stroke-width="1"/>
 
   <!-- Heatmap Label Row -->
@@ -519,9 +519,9 @@
   <line x1="496" y1="252" x2="972" y2="252" stroke="#13233E" stroke-width="1" stroke-dasharray="3 5"/>
   <line x1="496" y1="278" x2="972" y2="278" stroke="#1E3A5F" stroke-width="1"/>
 
-  <path d="M 498 274 C 519.5 274, 519.5 274, 540.9 274 C 562.3 274, 562.3 269.9, 583.8 269.9 C 605.3 269.9, 605.3 274, 626.7 274 C 648.2 274, 648.2 274, 669.6 274 C 691.0 274, 691.0 274, 712.5 274 C 734.0 274, 734.0 274, 755.5 274 C 777.0 274, 777.0 239.5, 798.4 239.5 C 819.8 239.5, 819.8 265.8, 841.3 265.8 C 862.8 265.8, 862.8 204, 884.2 204 C 905.7 204, 905.7 224.3, 927.1 224.3 C 948.5 224.3, 948.5 245.6, 970 245.6 L 970 278 L 498 278 Z" fill="url(#ad-wave-area)"/>
-  <path d="M 498 274 C 519.5 274, 519.5 274, 540.9 274 C 562.3 274, 562.3 269.9, 583.8 269.9 C 605.3 269.9, 605.3 274, 626.7 274 C 648.2 274, 648.2 274, 669.6 274 C 691.0 274, 691.0 274, 712.5 274 C 734.0 274, 734.0 274, 755.5 274 C 777.0 274, 777.0 239.5, 798.4 239.5 C 819.8 239.5, 819.8 265.8, 841.3 265.8 C 862.8 265.8, 862.8 204, 884.2 204 C 905.7 204, 905.7 224.3, 927.1 224.3 C 948.5 224.3, 948.5 245.6, 970 245.6" fill="none" stroke="url(#ad-wave-stroke)" stroke-width="2.4" stroke-linecap="round"/>
-  <path d="M 498 274 C 519.5 274, 519.5 274, 540.9 274 C 562.3 274, 562.3 269.9, 583.8 269.9 C 605.3 269.9, 605.3 274, 626.7 274 C 648.2 274, 648.2 274, 669.6 274 C 691.0 274, 691.0 274, 712.5 274 C 734.0 274, 734.0 274, 755.5 274 C 777.0 274, 777.0 239.5, 798.4 239.5 C 819.8 239.5, 819.8 265.8, 841.3 265.8 C 862.8 265.8, 862.8 204, 884.2 204 C 905.7 204, 905.7 224.3, 927.1 224.3 C 948.5 224.3, 948.5 245.6, 970 245.6" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" class="wave-pulse" filter="url(#ad-line-glow)"/>
+  <path d="M 498 274 C 519.5 274, 519.5 274, 540.9 274 C 562.3 274, 562.3 269.9, 583.8 269.9 C 605.3 269.9, 605.3 274, 626.7 274 C 648.2 274, 648.2 274, 669.6 274 C 691.0 274, 691.0 274, 712.5 274 C 734.0 274, 734.0 274, 755.5 274 C 777.0 274, 777.0 239.5, 798.4 239.5 C 819.8 239.5, 819.8 265.8, 841.3 265.8 C 862.8 265.8, 862.8 204, 884.2 204 C 905.7 204, 905.7 224.3, 927.1 224.3 C 948.5 224.3, 948.5 244.5, 970 244.5 L 970 278 L 498 278 Z" fill="url(#ad-wave-area)"/>
+  <path d="M 498 274 C 519.5 274, 519.5 274, 540.9 274 C 562.3 274, 562.3 269.9, 583.8 269.9 C 605.3 269.9, 605.3 274, 626.7 274 C 648.2 274, 648.2 274, 669.6 274 C 691.0 274, 691.0 274, 712.5 274 C 734.0 274, 734.0 274, 755.5 274 C 777.0 274, 777.0 239.5, 798.4 239.5 C 819.8 239.5, 819.8 265.8, 841.3 265.8 C 862.8 265.8, 862.8 204, 884.2 204 C 905.7 204, 905.7 224.3, 927.1 224.3 C 948.5 224.3, 948.5 244.5, 970 244.5" fill="none" stroke="url(#ad-wave-stroke)" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M 498 274 C 519.5 274, 519.5 274, 540.9 274 C 562.3 274, 562.3 269.9, 583.8 269.9 C 605.3 269.9, 605.3 274, 626.7 274 C 648.2 274, 648.2 274, 669.6 274 C 691.0 274, 691.0 274, 712.5 274 C 734.0 274, 734.0 274, 755.5 274 C 777.0 274, 777.0 239.5, 798.4 239.5 C 819.8 239.5, 819.8 265.8, 841.3 265.8 C 862.8 265.8, 862.8 204, 884.2 204 C 905.7 204, 905.7 224.3, 927.1 224.3 C 948.5 224.3, 948.5 244.5, 970 244.5" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" class="wave-pulse" filter="url(#ad-line-glow)"/>
   
       <circle cx="498" cy="274" r="2.6" fill="#00F0FF"/>
       <text x="498" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">01M</text>
@@ -545,6 +545,6 @@
       <text x="884.2" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">10M</text>
       <circle cx="927.1" cy="224.3" r="2.6" fill="#00F0FF"/>
       <text x="927.1" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">11M</text>
-      <circle cx="970" cy="245.6" r="4" fill="#10B981"/>
+      <circle cx="970" cy="244.5" r="4" fill="#10B981"/>
       <text x="970" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">12M</text>
 </svg>
