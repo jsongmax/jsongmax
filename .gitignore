@@ -1,0 +1,4 @@
+# Local preview studio (not needed on GitHub profile repo)
+preview/
+.DS_Store
+Thumbs.db

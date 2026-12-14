@@ -1,0 +1,277 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="296" viewBox="0 0 1000 296" role="img" aria-label="Flagship Project: oci-core">
+  <defs>
+    <linearGradient id="oci-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071022"/>
+      <stop offset="55%" stop-color="#0B152C"/>
+      <stop offset="100%" stop-color="#060C1A"/>
+    </linearGradient>
+    <radialGradient id="oci-glow" cx="76%" cy="46%" r="48%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#6366F1" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="oci-title" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#00F0FF"/>
+    </linearGradient>
+    <linearGradient id="oci-eq-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00F0FF"/>
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0.45"/>
+    </linearGradient>
+    <pattern id="oci-dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.7" fill="#38BDF8" fill-opacity="0.18"/>
+    </pattern>
+    <filter id="oci-neon" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'SFMono-Regular', monospace; }
+    @keyframes traceBorder {
+      0% { stroke-dashoffset: 2580; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes packetFlow {
+      0% { stroke-dashoffset: 48; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes corePulse {
+      0%, 100% { opacity: 0.9; }
+      50% { opacity: 0.45; }
+    }
+    .runner { stroke-dasharray: 180 2400; animation: traceBorder 7s linear infinite; }
+    .flow { stroke-dasharray: 8 16; animation: packetFlow 1.5s linear infinite; }
+    .flow-slow { stroke-dasharray: 7 17; animation: packetFlow 2.1s linear infinite; }
+    .pulse-ring { animation: corePulse 2.4s ease-in-out infinite; }
+  </style>
+
+  <!-- Main Panel -->
+  <rect x="2" y="2" width="996" height="292" rx="18" fill="url(#oci-bg)" stroke="#1E3A5F" stroke-width="1.3"/>
+  <rect x="2" y="2" width="996" height="292" rx="18" fill="url(#oci-glow)"/>
+  <rect x="2" y="2" width="996" height="292" rx="18" fill="none" stroke="#00F0FF" stroke-width="2" stroke-linecap="round" class="runner" filter="url(#oci-neon)"/>
+
+  <!-- LEFT: Project Story, Metrics & Features -->
+  <g transform="translate(32, 26)">
+    <!-- Eyebrow Badges -->
+    <rect x="0" y="0" width="154" height="24" rx="12" fill="#082F49" stroke="#00F0FF" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="13" y="15.5" fill="#7DD3FC" font-size="10" font-weight="700" letter-spacing="0.9" class="mono">★ FEATURED // 01</text>
+
+    <rect x="164" y="0" width="114" height="24" rx="12" fill="#064E3B" stroke="#10B981" stroke-opacity="0.6" stroke-width="1"/>
+    <circle cx="178" cy="12" r="3.5" fill="#34D399" class="pulse-ring"/>
+    <text x="188" y="15.5" fill="#6EE7B7" font-size="10.5" font-weight="700" class="mono">LIVE v0.8.0</text>
+
+    <rect x="288" y="0" width="136" height="24" rx="12" fill="#1E1B4B" stroke="#818CF8" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="356" y="15.5" text-anchor="middle" fill="#C7D2FE" font-size="10" font-weight="600" class="mono">ONLINE DEMO READY</text>
+
+    <!-- Title -->
+    <text x="0" y="64" fill="url(#oci-title)" font-size="34" font-weight="900" letter-spacing="0.6" class="sans">oci-core</text>
+    <text x="148" y="60" fill="#94A3B8" font-size="14" font-weight="600" class="sans">Oracle Cloud 多账号自托管控制面板</text>
+
+    <!-- Live Metric Chips -->
+    <g transform="translate(0, 78)">
+      <rect x="0" y="0" width="108" height="26" rx="7" fill="#1A1609" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="54" y="17" text-anchor="middle" fill="#FDE68A" font-size="11.5" font-weight="700" class="mono">★ 105 Stars</text>
+
+      <rect x="118" y="0" width="96" height="26" rx="7" fill="#0A1B2E" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="166" y="17" text-anchor="middle" fill="#BAE6FD" font-size="11.5" font-weight="700" class="mono">⑂ 9 Forks</text>
+
+      <rect x="224" y="0" width="132" height="26" rx="7" fill="#06201B" stroke="#10B981" stroke-opacity="0.5" stroke-width="1"/>
+      <text x="290" y="17" text-anchor="middle" fill="#6EE7B7" font-size="11.5" font-weight="700" class="mono">↓ 1,161+ DL</text>
+
+      <rect x="366" y="0" width="124" height="26" rx="7" fill="#18122E" stroke="#A78BFA" stroke-opacity="0.5" stroke-width="1"/>
+      <text x="428" y="17" text-anchor="middle" fill="#DDD6FE" font-size="11.5" font-weight="700" class="mono">◈ 36 Releases</text>
+    </g>
+
+    <!-- Concise Value Pitch -->
+    <text x="0" y="128" fill="#CBD5E1" font-size="12.5" class="sans">将多租户、多区域的 OCI 计算、网络、存储、账单与审计统一收拢至单一轻量控制台，</text>
+    <text x="0" y="147" fill="#94A3B8" font-size="12.2" class="sans">纯 Go SQLite 本地加密留存凭据，无第三方上报，开箱支持只读容量监控与自动守候。</text>
+
+    <!-- 6 Feature Matrix Chips -->
+    <g transform="translate(0, 162)">
+      
+      <g transform="translate(0, 0)">
+        <rect x="0" y="0" width="172" height="25" rx="6" fill="#0B162C" stroke="#1E3A5F" stroke-width="1"/>
+        <circle cx="11" cy="12.5" r="3" fill="#00F0FF"/>
+        <text x="21" y="16" fill="#E2E8F0" font-size="10.8" font-weight="500" class="sans">单二进制 go:embed + Docker</text>
+      </g>
+      <g transform="translate(180, 0)">
+        <rect x="0" y="0" width="172" height="25" rx="6" fill="#0B162C" stroke="#1E3A5F" stroke-width="1"/>
+        <circle cx="11" cy="12.5" r="3" fill="#38BDF8"/>
+        <text x="21" y="16" fill="#E2E8F0" font-size="10.8" font-weight="500" class="sans">自研 RSA-SHA256 零 SDK</text>
+      </g>
+      <g transform="translate(360, 0)">
+        <rect x="0" y="0" width="172" height="25" rx="6" fill="#0B162C" stroke="#1E3A5F" stroke-width="1"/>
+        <circle cx="11" cy="12.5" r="3" fill="#10B981"/>
+        <text x="21" y="16" fill="#E2E8F0" font-size="10.8" font-weight="500" class="sans">容量监控 &amp; 自动守候</text>
+      </g>
+      <g transform="translate(0, 32)">
+        <rect x="0" y="0" width="172" height="25" rx="6" fill="#0B162C" stroke="#1E3A5F" stroke-width="1"/>
+        <circle cx="11" cy="12.5" r="3" fill="#818CF8"/>
+        <text x="21" y="16" fill="#E2E8F0" font-size="10.8" font-weight="500" class="sans">多租户聚合 + SSE 实时推送</text>
+      </g>
+      <g transform="translate(180, 32)">
+        <rect x="0" y="0" width="172" height="25" rx="6" fill="#0B162C" stroke="#1E3A5F" stroke-width="1"/>
+        <circle cx="11" cy="12.5" r="3" fill="#F59E0B"/>
+        <text x="21" y="16" fill="#E2E8F0" font-size="10.8" font-weight="500" class="sans">Argon2id + TOTP + 双审计</text>
+      </g>
+      <g transform="translate(360, 32)">
+        <rect x="0" y="0" width="172" height="25" rx="6" fill="#0B162C" stroke="#1E3A5F" stroke-width="1"/>
+        <circle cx="11" cy="12.5" r="3" fill="#F472B6"/>
+        <text x="21" y="16" fill="#E2E8F0" font-size="10.8" font-weight="500" class="sans">账单分析 &amp; 引导卷救援</text>
+      </g>
+    </g>
+
+    <!-- Language Composition Bar -->
+    <g transform="translate(0, 232)">
+      <rect x="0" y="0" width="297" height="6" rx="3" fill="#00ADD8"/>
+      <rect x="300" y="0" width="120" height="6" rx="3" fill="#34D399"/>
+      <rect x="423" y="0" width="101" height="6" rx="3" fill="#38BDF8"/>
+      <text x="0" y="21" fill="#7DD3FC" font-size="10.5" font-weight="600" class="mono">Go 56.7%</text>
+      <text x="86" y="21" fill="#6EE7B7" font-size="10.5" font-weight="600" class="mono">Vue 3 23.5%</text>
+      <text x="192" y="21" fill="#93C5FD" font-size="10.5" font-weight="600" class="mono">TypeScript 18.8%</text>
+      <text x="524" y="21" text-anchor="end" fill="#00F0FF" font-size="10.5" font-weight="700" class="mono">OPEN REPOSITORY ↗</text>
+    </g>
+  </g>
+
+  <!-- RIGHT: Animated Live Architecture Topology Diagram -->
+  <g transform="translate(592, 22)">
+    <rect x="0" y="0" width="378" height="252" rx="14" fill="#040814" stroke="#1E3A5F" stroke-width="1.2"/>
+    <rect x="0" y="0" width="378" height="252" rx="14" fill="url(#oci-dots)"/>
+
+    <!-- Header bar of Topology -->
+    <rect x="0" y="0" width="378" height="30" rx="14" fill="#0A1428"/>
+    <rect x="0" y="16" width="378" height="14" fill="#0A1428"/>
+    <circle cx="16" cy="15" r="3.5" fill="#F43F5E"/>
+    <circle cx="29" cy="15" r="3.5" fill="#F59E0B"/>
+    <circle cx="42" cy="15" r="3.5" fill="#10B981"/>
+    <text x="60" y="18.5" fill="#7DD3FC" font-size="10" font-weight="700" letter-spacing="0.8" class="mono">ARCHITECTURE OVERVIEW</text>
+
+    <!-- Animated Circuit Paths -->
+    <!-- Input paths -> Center Core -->
+    <path d="M 108 66 C 138 66, 134 106, 152 106" fill="none" stroke="#1E3A5F" stroke-width="1.8"/>
+    <path d="M 108 66 C 138 66, 134 106, 152 106" fill="none" stroke="#00F0FF" stroke-width="2" class="flow" filter="url(#oci-neon)"/>
+
+    <path d="M 108 110 L 152 110" fill="none" stroke="#1E3A5F" stroke-width="1.8"/>
+    <path d="M 108 110 L 152 110" fill="none" stroke="#10B981" stroke-width="2" class="flow-slow" filter="url(#oci-neon)"/>
+
+    <path d="M 108 154 C 138 154, 134 114, 152 114" fill="none" stroke="#1E3A5F" stroke-width="1.8"/>
+    <path d="M 108 154 C 138 154, 134 114, 152 114" fill="none" stroke="#A78BFA" stroke-width="2" class="flow" filter="url(#oci-neon)"/>
+
+    <!-- Center Core -> Output paths -->
+    <path d="M 232 102 C 254 102, 250 76, 268 76" fill="none" stroke="#1E3A5F" stroke-width="1.8"/>
+    <path d="M 232 102 C 254 102, 250 76, 268 76" fill="none" stroke="#38BDF8" stroke-width="2" class="flow" filter="url(#oci-neon)"/>
+
+    <path d="M 232 118 C 254 118, 250 144, 268 144" fill="none" stroke="#1E3A5F" stroke-width="1.8"/>
+    <path d="M 232 118 C 254 118, 250 144, 268 144" fill="none" stroke="#F59E0B" stroke-width="2" class="flow-slow" filter="url(#oci-neon)"/>
+
+    <!-- Left Input Nodes -->
+    <g transform="translate(14, 50)">
+      <rect width="94" height="32" rx="7" fill="#0B1930" stroke="#00F0FF" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="47" y="14" text-anchor="middle" fill="#7DD3FC" font-size="9" font-weight="700" class="mono">OCI TENANTS</text>
+      <text x="47" y="25" text-anchor="middle" fill="#94A3B8" font-size="8" class="mono">Multi-Region</text>
+    </g>
+    <g transform="translate(14, 94)">
+      <rect width="94" height="32" rx="7" fill="#07221B" stroke="#10B981" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="47" y="14" text-anchor="middle" fill="#6EE7B7" font-size="9" font-weight="700" class="mono">CAPACITY API</text>
+      <text x="47" y="25" text-anchor="middle" fill="#94A3B8" font-size="8" class="mono">Read-Only Poll</text>
+    </g>
+    <g transform="translate(14, 138)">
+      <rect width="94" height="32" rx="7" fill="#1A1230" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="47" y="14" text-anchor="middle" fill="#DDD6FE" font-size="9" font-weight="700" class="mono">USAGE &amp; AUDIT</text>
+      <text x="47" y="25" text-anchor="middle" fill="#94A3B8" font-size="8" class="mono">VCN / Billing</text>
+    </g>
+
+    <!-- Central Core Binary Engine -->
+    <g transform="translate(152, 76)">
+      <rect width="80" height="68" rx="12" fill="#0B1D3A" stroke="#00F0FF" stroke-width="1.8" filter="url(#oci-neon)"/>
+      <text x="40" y="23" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800" class="mono">OCI-CORE</text>
+      <text x="40" y="38" text-anchor="middle" fill="#00F0FF" font-size="8.5" font-weight="700" class="mono">Go Binary</text>
+      <text x="40" y="51" text-anchor="middle" fill="#94A3B8" font-size="8" class="mono">RSA-SHA256</text>
+      <text x="40" y="62" text-anchor="middle" fill="#34D399" font-size="7.5" class="mono">SQLite Vault</text>
+    </g>
+
+    <!-- Right Output Nodes -->
+    <g transform="translate(268, 56)">
+      <rect width="96" height="40" rx="8" fill="#0B1930" stroke="#38BDF8" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="48" y="17" text-anchor="middle" fill="#BAE6FD" font-size="9.2" font-weight="700" class="mono">VUE 3 UI</text>
+      <text x="48" y="30" text-anchor="middle" fill="#94A3B8" font-size="8" class="mono">SSE Live Push</text>
+    </g>
+    <g transform="translate(268, 124)">
+      <rect width="96" height="40" rx="8" fill="#1F1507" stroke="#F59E0B" stroke-opacity="0.6" stroke-width="1"/>
+      <text x="48" y="17" text-anchor="middle" fill="#FDE68A" font-size="9.2" font-weight="700" class="mono">AUTO WATCH</text>
+      <text x="48" y="30" text-anchor="middle" fill="#94A3B8" font-size="8" class="mono">Stock &amp; Alerts</text>
+    </g>
+
+    <!-- Bottom Real-Time Telemetry Bar Graph -->
+    <line x1="14" y1="182" x2="364" y2="182" stroke="#1E293B" stroke-width="1"/>
+    <rect x="18" y="210" width="11" height="14" rx="2.5" fill="url(#oci-eq-grad)">
+          <animate attributeName="height" values="14;6;14" dur="1.60s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="210;218;210" dur="1.60s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="39" y="200" width="11" height="24" rx="2.5" fill="url(#oci-eq-grad)">
+          <animate attributeName="height" values="24;10;24" dur="1.95s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="200;214;200" dur="1.95s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="60" y="206" width="11" height="18" rx="2.5" fill="url(#oci-eq-grad)">
+          <animate attributeName="height" values="18;8;18" dur="2.30s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="206;216;206" dur="2.30s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="81" y="194" width="11" height="30" rx="2.5" fill="url(#oci-eq-grad)">
+          <animate attributeName="height" values="30;13;30" dur="2.65s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="194;211;194" dur="2.65s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="102" y="202" width="11" height="22" rx="2.5" fill="url(#oci-eq-grad)">
+          <animate attributeName="height" values="22;9;22" dur="3.00s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="202;215;202" dur="3.00s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="123" y="190" width="11" height="34" rx="2.5" fill="url(#oci-eq-grad)">
+          <animate attributeName="height" values="34;14;34" dur="1.60s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="190;210;190" dur="1.60s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="144" y="198" width="11" height="26" rx="2.5" fill="url(#oci-eq-grad)">
+          <animate attributeName="height" values="26;11;26" dur="1.95s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="198;213;198" dur="1.95s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="165" y="204" width="11" height="20" rx="2.5" fill="url(#oci-eq-grad)">
+          <animate attributeName="height" values="20;8;20" dur="2.30s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="204;216;204" dur="2.30s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="186" y="192" width="11" height="32" rx="2.5" fill="url(#oci-eq-grad)">
+          <animate attributeName="height" values="32;13;32" dur="2.65s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="192;211;192" dur="2.65s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="207" y="196" width="11" height="28" rx="2.5" fill="url(#oci-eq-grad)">
+          <animate attributeName="height" values="28;12;28" dur="3.00s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="196;212;196" dur="3.00s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="228" y="208" width="11" height="16" rx="2.5" fill="url(#oci-eq-grad)">
+          <animate attributeName="height" values="16;7;16" dur="1.60s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="208;217;208" dur="1.60s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="249" y="195" width="11" height="29" rx="2.5" fill="url(#oci-eq-grad)">
+          <animate attributeName="height" values="29;12;29" dur="1.95s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="195;212;195" dur="1.95s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="270" y="200" width="11" height="24" rx="2.5" fill="url(#oci-eq-grad)">
+          <animate attributeName="height" values="24;10;24" dur="2.30s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="200;214;200" dur="2.30s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="291" y="205" width="11" height="19" rx="2.5" fill="url(#oci-eq-grad)">
+          <animate attributeName="height" values="19;8;19" dur="2.65s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="205;216;205" dur="2.65s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="312" y="197" width="11" height="27" rx="2.5" fill="url(#oci-eq-grad)">
+          <animate attributeName="height" values="27;11;27" dur="3.00s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="197;213;197" dur="3.00s" repeatCount="indefinite"/>
+        </rect>
+        <rect x="333" y="203" width="11" height="21" rx="2.5" fill="url(#oci-eq-grad)">
+          <animate attributeName="height" values="21;9;21" dur="1.60s" repeatCount="indefinite"/>
+          <animate attributeName="y" values="203;215;203" dur="1.60s" repeatCount="indefinite"/>
+        </rect>
+    <text x="18" y="241" fill="#64748B" font-size="8.8" font-weight="600" class="mono">SSE LIVE UPDATES · ZERO OFFICIAL SDK OVERHEAD</text>
+    <circle cx="356" cy="238" r="3.5" fill="#10B981" class="pulse-ring"/>
+  </g>
+</svg>

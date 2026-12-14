@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="244" viewBox="0 0 490 244" role="img" aria-label="replit2api">
+  <defs>
+    <linearGradient id="r2a-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091122"/>
+      <stop offset="100%" stop-color="#050914"/>
+    </linearGradient>
+    <radialGradient id="r2a-glow" cx="88%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="r2a-neon" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'SFMono-Regular', monospace; }
+    @keyframes beam-r2a {
+      0% { stroke-dashoffset: 1460; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes blink-r2a {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.2; }
+    }
+    @keyframes flow-r2a {
+      0% { stroke-dashoffset: 36; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .runner { stroke-dasharray: 110 1350; animation: beam-r2a 6.8s linear infinite; }
+    .blink { animation: blink-r2a 1.4s ease-in-out infinite; }
+    .flow { stroke-dasharray: 6 12; animation: flow-r2a 1.6s linear infinite; }
+  </style>
+
+  <!-- Card Frame -->
+  <rect x="2" y="2" width="486" height="240" rx="16" fill="url(#r2a-bg)" stroke="#A78BFA" stroke-opacity="0.3" stroke-width="1.2"/>
+  <rect x="2" y="2" width="486" height="240" rx="16" fill="url(#r2a-glow)"/>
+  <rect x="2" y="2" width="486" height="240" rx="16" fill="none" stroke="#A78BFA" stroke-width="1.8" stroke-linecap="round" class="runner" filter="url(#r2a-neon)"/>
+
+  <!-- Header Eyebrow -->
+  <g transform="translate(24, 20)">
+    <text x="0" y="13" fill="#A78BFA" font-size="9.5" font-weight="700" letter-spacing="1.1" class="mono">AI PROXY // 04</text>
+    <rect x="172" y="0" width="84" height="19" rx="9.5" fill="#2E1065" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="214" y="12.5" text-anchor="middle" fill="#F8FAFC" font-size="9.5" font-weight="700" class="mono">v1.1.7</text>
+  </g>
+
+  <!-- Mini Animated Visual Icon (Top Right) -->
+  <g transform="translate(344, 16)">
+    
+      <rect width="126" height="74" rx="10" fill="#0D081C" stroke="#A78BFA" stroke-opacity="0.5" stroke-width="1"/>
+      <path d="M 38 18 L 76 37 M 38 37 L 76 37 M 38 56 L 76 37" stroke="#A78BFA" stroke-width="1.5" class="flow"/>
+      <rect x="8" y="11" width="32" height="14" rx="3.5" fill="#1E1B4B" stroke="#60A5FA" stroke-width="0.9"/>
+      <text x="24" y="20.5" text-anchor="middle" fill="#BFDBFE" font-size="7" font-weight="700" class="mono">GPT</text>
+      <rect x="8" y="30" width="32" height="14" rx="3.5" fill="#2E1065" stroke="#C084FC" stroke-width="0.9"/>
+      <text x="24" y="39.5" text-anchor="middle" fill="#E9D5FF" font-size="7" font-weight="700" class="mono">CLD</text>
+      <rect x="8" y="49" width="32" height="14" rx="3.5" fill="#082F49" stroke="#38BDF8" stroke-width="0.9"/>
+      <text x="24" y="58.5" text-anchor="middle" fill="#BAE6FD" font-size="7" font-weight="700" class="mono">GEM</text>
+      <rect x="76" y="22" width="42" height="30" rx="7" fill="#3B0764" stroke="#C084FC" stroke-width="1.4" filter="url(#r2a-neon)"/>
+      <text x="97" y="35" text-anchor="middle" fill="#FFFFFF" font-size="8" font-weight="800" class="mono">UNIFIED</text>
+      <text x="97" y="45.5" text-anchor="middle" fill="#DDD6FE" font-size="7" class="mono">/v1/chat</text>
+    
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="24" y="68" fill="#FFFFFF" font-size="25" font-weight="800" letter-spacing="0.4" class="sans">replit2api</text>
+  <text x="24" y="88" fill="#94A3B8" font-size="11.5" font-weight="600" class="sans">多模型统一 OpenAI 兼容代理网关</text>
+
+  <!-- Stat Chips -->
+  <g transform="translate(24, 99)">
+    
+      <g transform="translate(0, 0)">
+        <rect width="98" height="22" rx="6" fill="#2E1065" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1"/>
+        <text x="49" y="14.5" text-anchor="middle" fill="#F1F5F9" font-size="10.2" font-weight="700" class="mono">⑂ 3 Forks</text>
+      </g>
+      <g transform="translate(106, 0)">
+        <rect width="98" height="22" rx="6" fill="#2E1065" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1"/>
+        <text x="49" y="14.5" text-anchor="middle" fill="#F1F5F9" font-size="10.2" font-weight="700" class="mono">4 Providers</text>
+      </g>
+      <g transform="translate(212, 0)">
+        <rect width="98" height="22" rx="6" fill="#2E1065" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1"/>
+        <text x="49" y="14.5" text-anchor="middle" fill="#F1F5F9" font-size="10.2" font-weight="700" class="mono">Hot Update</text>
+      </g>
+  </g>
+
+  <!-- Description -->
+  <text x="24" y="140" fill="#CBD5E1" font-size="11.4" class="sans">将 OpenAI、Claude、Gemini、OpenRouter 聚合成单一标准端点，</text>
+  <text x="24" y="156" fill="#94A3B8" font-size="11.2" class="sans">适配主流 AI 客户端，支持扩展思考、工具调用与多节点舰队。</text>
+
+  <!-- 2x2 Feature Pills -->
+  <g transform="translate(24, 167)">
+    
+      <g transform="translate(0, 0)">
+        <rect width="214" height="23" rx="6" fill="#0B1529" stroke="#1E3354" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.6" fill="#A78BFA"/>
+        <text x="19" y="15" fill="#E2E8F0" font-size="10.4" class="sans">四大主流 AI 服务商统一路由</text>
+      </g>
+      <g transform="translate(222, 0)">
+        <rect width="214" height="23" rx="6" fill="#0B1529" stroke="#1E3354" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.6" fill="#A78BFA"/>
+        <text x="19" y="15" fill="#E2E8F0" font-size="10.4" class="sans">Extended Thinking &amp; Tool Call</text>
+      </g>
+      <g transform="translate(0, 29)">
+        <rect width="214" height="23" rx="6" fill="#0B1529" stroke="#1E3354" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.6" fill="#A78BFA"/>
+        <text x="19" y="15" fill="#E2E8F0" font-size="10.4" class="sans">Fleet Manager 多节点管理</text>
+      </g>
+      <g transform="translate(222, 29)">
+        <rect width="214" height="23" rx="6" fill="#0B1529" stroke="#1E3354" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.6" fill="#A78BFA"/>
+        <text x="19" y="15" fill="#E2E8F0" font-size="10.4" class="sans">Replit Remix 一键部署 + 热更</text>
+      </g>
+  </g>
+
+  <!-- Footer -->
+  <text x="24" y="233" fill="#A78BFA" font-size="9.5" font-weight="700" class="mono">TYPESCRIPT 95.6% · HTML 2.4% · OPENAI API</text>
+  <text x="466" y="233" text-anchor="end" fill="#64748B" font-size="9.5" font-weight="700" class="mono">VIEW PROJECT ↗</text>
+</svg>

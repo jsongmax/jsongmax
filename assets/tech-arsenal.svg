@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="214" viewBox="0 0 1000 214" role="img" aria-label="Tech Arsenal Matrix">
+  <defs>
+    <linearGradient id="ta-chassis" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060B18"/>
+      <stop offset="100%" stop-color="#040812"/>
+    </linearGradient>
+    <linearGradient id="ta-card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B152A"/>
+      <stop offset="100%" stop-color="#070E1E"/>
+    </linearGradient>
+    <linearGradient id="ta-rail" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00ADD8"/>
+      <stop offset="33%" stop-color="#34D399"/>
+      <stop offset="66%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'SFMono-Regular', monospace; }
+    @keyframes circuitFlow {
+      0% { stroke-dashoffset: 64; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .pulse-bus { stroke-dasharray: 14 50; animation: circuitFlow 2.2s linear infinite; }
+  </style>
+
+  <!-- Unified Obsidian Outer Chassis (Crisp in Dark & Light GitHub Themes) -->
+  <rect x="2" y="2" width="996" height="210" rx="16" fill="url(#ta-chassis)" stroke="#1E3A5F" stroke-width="1.2"/>
+
+  <!-- Vertical Connectors to Philosophy Bus -->
+  <path d="M 137 154 L 137 170 M 379 154 L 379 170 M 621 154 L 621 170 M 863 154 L 863 170" stroke="#1E3A5F" stroke-width="1.8"/>
+  <path d="M 137 154 L 137 170 M 379 154 L 379 170 M 621 154 L 621 170 M 863 154 L 863 170" stroke="#00F0FF" stroke-width="1.8" class="pulse-bus"/>
+
+  
+  <g transform="translate(23, 18)">
+    <rect width="228" height="136" rx="13" fill="url(#ta-card)" stroke="#00ADD8" stroke-opacity="0.36" stroke-width="1.2"/>
+    <rect x="14" y="0" width="52" height="2.4" rx="1.2" fill="#00ADD8"/>
+    <text x="14" y="27" fill="#00ADD8" font-size="9.8" font-weight="800" letter-spacing="0.7" class="mono">01 // SYSTEMS &amp; BACKEND</text>
+    <line x1="14" y1="36" x2="214" y2="36" stroke="#162542" stroke-width="1"/>
+    
+        <rect x="13" y="48" width="99" height="22" rx="6" fill="#0B1529" stroke="#00ADD8" stroke-opacity="0.34" stroke-width="1"/>
+        <text x="62.5" y="62.5" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">Go 1.26</text>
+        <rect x="116" y="48" width="99" height="22" rx="6" fill="#0B1529" stroke="#00ADD8" stroke-opacity="0.34" stroke-width="1"/>
+        <text x="165.5" y="62.5" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">Python</text>
+        <rect x="13" y="76" width="99" height="22" rx="6" fill="#0B1529" stroke="#00ADD8" stroke-opacity="0.34" stroke-width="1"/>
+        <text x="62.5" y="90.5" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">SQLite</text>
+        <rect x="116" y="76" width="99" height="22" rx="6" fill="#0B1529" stroke="#00ADD8" stroke-opacity="0.34" stroke-width="1"/>
+        <text x="165.5" y="90.5" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">REST / SSE</text>
+        <rect x="13" y="104" width="99" height="22" rx="6" fill="#0B1529" stroke="#00ADD8" stroke-opacity="0.34" stroke-width="1"/>
+        <text x="62.5" y="118.5" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">Single Binary</text>
+        <rect x="116" y="104" width="99" height="22" rx="6" fill="#0B1529" stroke="#00ADD8" stroke-opacity="0.34" stroke-width="1"/>
+        <text x="165.5" y="118.5" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">Zero-Dep SDK</text>
+  </g>
+
+  <g transform="translate(265, 18)">
+    <rect width="228" height="136" rx="13" fill="url(#ta-card)" stroke="#34D399" stroke-opacity="0.36" stroke-width="1.2"/>
+    <rect x="14" y="0" width="52" height="2.4" rx="1.2" fill="#34D399"/>
+    <text x="14" y="27" fill="#34D399" font-size="9.8" font-weight="800" letter-spacing="0.7" class="mono">02 // FRONTEND &amp; MOBILE</text>
+    <line x1="14" y1="36" x2="214" y2="36" stroke="#162542" stroke-width="1"/>
+    
+        <rect x="13" y="48" width="99" height="22" rx="6" fill="#0B1529" stroke="#34D399" stroke-opacity="0.34" stroke-width="1"/>
+        <text x="62.5" y="62.5" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">TypeScript</text>
+        <rect x="116" y="48" width="99" height="22" rx="6" fill="#0B1529" stroke="#34D399" stroke-opacity="0.34" stroke-width="1"/>
+        <text x="165.5" y="62.5" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">Vue 3</text>
+        <rect x="13" y="76" width="99" height="22" rx="6" fill="#0B1529" stroke="#34D399" stroke-opacity="0.34" stroke-width="1"/>
+        <text x="62.5" y="90.5" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">React 19</text>
+        <rect x="116" y="76" width="99" height="22" rx="6" fill="#0B1529" stroke="#34D399" stroke-opacity="0.34" stroke-width="1"/>
+        <text x="165.5" y="90.5" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">Kotlin</text>
+        <rect x="13" y="104" width="99" height="22" rx="6" fill="#0B1529" stroke="#34D399" stroke-opacity="0.34" stroke-width="1"/>
+        <text x="62.5" y="118.5" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">Compose M3</text>
+        <rect x="116" y="104" width="99" height="22" rx="6" fill="#0B1529" stroke="#34D399" stroke-opacity="0.34" stroke-width="1"/>
+        <text x="165.5" y="118.5" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">Dual-Skin UI</text>
+  </g>
+
+  <g transform="translate(507, 18)">
+    <rect width="228" height="136" rx="13" fill="url(#ta-card)" stroke="#F59E0B" stroke-opacity="0.36" stroke-width="1.2"/>
+    <rect x="14" y="0" width="52" height="2.4" rx="1.2" fill="#F59E0B"/>
+    <text x="14" y="27" fill="#F59E0B" font-size="9.8" font-weight="800" letter-spacing="0.7" class="mono">03 // CLOUD &amp; SELF-HOST</text>
+    <line x1="14" y1="36" x2="214" y2="36" stroke="#162542" stroke-width="1"/>
+    
+        <rect x="13" y="48" width="99" height="22" rx="6" fill="#0B1529" stroke="#F59E0B" stroke-opacity="0.34" stroke-width="1"/>
+        <text x="62.5" y="62.5" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">Oracle Cloud</text>
+        <rect x="116" y="48" width="99" height="22" rx="6" fill="#0B1529" stroke="#F59E0B" stroke-opacity="0.34" stroke-width="1"/>
+        <text x="165.5" y="62.5" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">CF Workers</text>
+        <rect x="13" y="76" width="99" height="22" rx="6" fill="#0B1529" stroke="#F59E0B" stroke-opacity="0.34" stroke-width="1"/>
+        <text x="62.5" y="90.5" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">Docker / GHCR</text>
+        <rect x="116" y="76" width="99" height="22" rx="6" fill="#0B1529" stroke="#F59E0B" stroke-opacity="0.34" stroke-width="1"/>
+        <text x="165.5" y="90.5" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">Linux Ops</text>
+        <rect x="13" y="104" width="99" height="22" rx="6" fill="#0B1529" stroke="#F59E0B" stroke-opacity="0.34" stroke-width="1"/>
+        <text x="62.5" y="118.5" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">R2 / Cron</text>
+        <rect x="116" y="104" width="99" height="22" rx="6" fill="#0B1529" stroke="#F59E0B" stroke-opacity="0.34" stroke-width="1"/>
+        <text x="165.5" y="118.5" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">Web Terminal</text>
+  </g>
+
+  <g transform="translate(749, 18)">
+    <rect width="228" height="136" rx="13" fill="url(#ta-card)" stroke="#A78BFA" stroke-opacity="0.36" stroke-width="1.2"/>
+    <rect x="14" y="0" width="52" height="2.4" rx="1.2" fill="#A78BFA"/>
+    <text x="14" y="27" fill="#A78BFA" font-size="9.8" font-weight="800" letter-spacing="0.7" class="mono">04 // AI &amp; SECURITY OPS</text>
+    <line x1="14" y1="36" x2="214" y2="36" stroke="#162542" stroke-width="1"/>
+    
+        <rect x="13" y="48" width="99" height="22" rx="6" fill="#0B1529" stroke="#A78BFA" stroke-opacity="0.34" stroke-width="1"/>
+        <text x="62.5" y="62.5" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">AI Gateways</text>
+        <rect x="116" y="48" width="99" height="22" rx="6" fill="#0B1529" stroke="#A78BFA" stroke-opacity="0.34" stroke-width="1"/>
+        <text x="165.5" y="62.5" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">LLM Routing</text>
+        <rect x="13" y="76" width="99" height="22" rx="6" fill="#0B1529" stroke="#A78BFA" stroke-opacity="0.34" stroke-width="1"/>
+        <text x="62.5" y="90.5" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">Argon2id/TOTP</text>
+        <rect x="116" y="76" width="99" height="22" rx="6" fill="#0B1529" stroke="#A78BFA" stroke-opacity="0.34" stroke-width="1"/>
+        <text x="165.5" y="90.5" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">Dual Audit</text>
+        <rect x="13" y="104" width="99" height="22" rx="6" fill="#0B1529" stroke="#A78BFA" stroke-opacity="0.34" stroke-width="1"/>
+        <text x="62.5" y="118.5" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">RSA-SHA256</text>
+        <rect x="116" y="104" width="99" height="22" rx="6" fill="#0B1529" stroke="#A78BFA" stroke-opacity="0.34" stroke-width="1"/>
+        <text x="165.5" y="118.5" text-anchor="middle" fill="#E2E8F0" font-size="10" font-weight="600" class="mono">CVE Research</text>
+  </g>
+
+  <!-- Bottom Engineering Philosophy Bus -->
+  <rect x="23" y="168" width="954" height="29" rx="8" fill="#081224" stroke="#1E3A5F" stroke-width="1.2"/>
+  <line x1="30" y1="168" x2="970" y2="168" stroke="url(#ta-rail)" stroke-width="1.8" stroke-opacity="0.75"/>
+  <text x="500" y="186.5" text-anchor="middle" fill="#CBD5E1" font-size="10.5" font-weight="700" letter-spacing="1.4" class="mono">FOCUS  ·  SINGLE-BINARY  ·  SELF-HOSTED  ·  LOCAL-FIRST  ·  OPEN-SOURCE</text>
+</svg>

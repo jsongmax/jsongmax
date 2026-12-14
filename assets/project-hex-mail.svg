@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="244" viewBox="0 0 490 244" role="img" aria-label="hex-mail">
+  <defs>
+    <linearGradient id="hxm-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091122"/>
+      <stop offset="100%" stop-color="#050914"/>
+    </linearGradient>
+    <radialGradient id="hxm-glow" cx="88%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="hxm-neon" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'SFMono-Regular', monospace; }
+    @keyframes beam-hxm {
+      0% { stroke-dashoffset: 1460; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes blink-hxm {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.2; }
+    }
+    @keyframes flow-hxm {
+      0% { stroke-dashoffset: 36; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .runner { stroke-dasharray: 110 1350; animation: beam-hxm 6.8s linear infinite; }
+    .blink { animation: blink-hxm 1.4s ease-in-out infinite; }
+    .flow { stroke-dasharray: 6 12; animation: flow-hxm 1.6s linear infinite; }
+  </style>
+
+  <!-- Card Frame -->
+  <rect x="2" y="2" width="486" height="240" rx="16" fill="url(#hxm-bg)" stroke="#10B981" stroke-opacity="0.3" stroke-width="1.2"/>
+  <rect x="2" y="2" width="486" height="240" rx="16" fill="url(#hxm-glow)"/>
+  <rect x="2" y="2" width="486" height="240" rx="16" fill="none" stroke="#10B981" stroke-width="1.8" stroke-linecap="round" class="runner" filter="url(#hxm-neon)"/>
+
+  <!-- Header Eyebrow -->
+  <g transform="translate(24, 20)">
+    <text x="0" y="13" fill="#10B981" font-size="9.5" font-weight="700" letter-spacing="1.1" class="mono">TEMP MAIL // 03</text>
+    <rect x="172" y="0" width="84" height="19" rx="9.5" fill="#064E3B" stroke="#10B981" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="214" y="12.5" text-anchor="middle" fill="#F8FAFC" font-size="9.5" font-weight="700" class="mono">160 TESTS</text>
+  </g>
+
+  <!-- Mini Animated Visual Icon (Top Right) -->
+  <g transform="translate(344, 16)">
+    
+      <rect width="126" height="74" rx="10" fill="#03120D" stroke="#10B981" stroke-opacity="0.55" stroke-width="1"/>
+      <text x="10" y="17" fill="#34D399" font-size="8" font-weight="700" class="mono">TERM::INBOX_LIVE</text>
+      <line x1="8" y1="22" x2="118" y2="22" stroke="#10B981" stroke-opacity="0.3" stroke-width="1"/>
+      <rect x="10" y="28" width="106" height="20" rx="4" fill="#06291E" stroke="#F59E0B" stroke-opacity="0.65" stroke-width="1"/>
+      <text x="63" y="41" text-anchor="middle" fill="#FDE68A" font-size="10.5" font-weight="800" letter-spacing="1.4" class="mono">OTP: 849201</text>
+      <rect x="10" y="54" width="32" height="13" rx="3" fill="#064E3B" stroke="#10B981" stroke-opacity="0.6" stroke-width="0.8"/>
+      <text x="26" y="63" text-anchor="middle" fill="#6EE7B7" font-size="7" font-weight="700" class="mono">SPF</text>
+      <rect x="46" y="54" width="34" height="13" rx="3" fill="#064E3B" stroke="#10B981" stroke-opacity="0.6" stroke-width="0.8"/>
+      <text x="63" y="63" text-anchor="middle" fill="#6EE7B7" font-size="7" font-weight="700" class="mono">DKIM</text>
+      <rect x="84" y="54" width="32" height="13" rx="3" fill="#064E3B" stroke="#10B981" stroke-opacity="0.6" stroke-width="0.8"/>
+      <text x="100" y="63" text-anchor="middle" fill="#6EE7B7" font-size="7" font-weight="700" class="mono">DMARC</text>
+      <circle cx="114" cy="14" r="3" fill="#10B981" class="blink"/>
+    
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="24" y="68" fill="#FFFFFF" font-size="25" font-weight="800" letter-spacing="0.4" class="sans">hex-mail</text>
+  <text x="24" y="88" fill="#94A3B8" font-size="11.5" font-weight="600" class="sans">Cloudflare Workers 自托管临时邮箱</text>
+
+  <!-- Stat Chips -->
+  <g transform="translate(24, 99)">
+    
+      <g transform="translate(0, 0)">
+        <rect width="98" height="22" rx="6" fill="#064E3B" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+        <text x="49" y="14.5" text-anchor="middle" fill="#F1F5F9" font-size="10.2" font-weight="700" class="mono">★ 1 Star</text>
+      </g>
+      <g transform="translate(106, 0)">
+        <rect width="98" height="22" rx="6" fill="#064E3B" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+        <text x="49" y="14.5" text-anchor="middle" fill="#F1F5F9" font-size="10.2" font-weight="700" class="mono">CF Workers</text>
+      </g>
+      <g transform="translate(212, 0)">
+        <rect width="98" height="22" rx="6" fill="#064E3B" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+        <text x="49" y="14.5" text-anchor="middle" fill="#F1F5F9" font-size="10.2" font-weight="700" class="mono">TS 7 + React</text>
+      </g>
+  </g>
+
+  <!-- Description -->
+  <text x="24" y="140" fill="#CBD5E1" font-size="11.4" class="sans">前端资源、API、email() 收信与定时清理合于单一 Worker，</text>
+  <text x="24" y="156" fill="#94A3B8" font-size="11.2" class="sans">零版本漂移；原始 .eml 落 R2 容错，自动提取 4–8 位验证码。</text>
+
+  <!-- 2x2 Feature Pills -->
+  <g transform="translate(24, 167)">
+    
+      <g transform="translate(0, 0)">
+        <rect width="214" height="23" rx="6" fill="#0B1529" stroke="#1E3354" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.6" fill="#10B981"/>
+        <text x="19" y="15" fill="#E2E8F0" font-size="10.4" class="sans">Catch-all 整域收信 + R2 容错</text>
+      </g>
+      <g transform="translate(222, 0)">
+        <rect width="214" height="23" rx="6" fill="#0B1529" stroke="#1E3354" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.6" fill="#10B981"/>
+        <text x="19" y="15" fill="#E2E8F0" font-size="10.4" class="sans">SPF / DKIM / DMARC 校验横幅</text>
+      </g>
+      <g transform="translate(0, 29)">
+        <rect width="214" height="23" rx="6" fill="#0B1529" stroke="#1E3354" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.6" fill="#10B981"/>
+        <text x="19" y="15" fill="#E2E8F0" font-size="10.4" class="sans">验证码高亮复制 + 追踪拦截</text>
+      </g>
+      <g transform="translate(222, 29)">
+        <rect width="214" height="23" rx="6" fill="#0B1529" stroke="#1E3354" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.6" fill="#10B981"/>
+        <text x="19" y="15" fill="#E2E8F0" font-size="10.4" class="sans">Terminal/Modern 双皮肤 + ⌘K</text>
+      </g>
+  </g>
+
+  <!-- Footer -->
+  <text x="24" y="233" fill="#10B981" font-size="9.5" font-weight="700" class="mono">TYPESCRIPT 63.8% · JAVASCRIPT 18.3% · CLOUDFLARE R2</text>
+  <text x="466" y="233" text-anchor="end" fill="#64748B" font-size="9.5" font-weight="700" class="mono">VIEW PROJECT ↗</text>
+</svg>

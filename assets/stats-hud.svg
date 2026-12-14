@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="146" viewBox="0 0 1000 146" role="img" aria-label="GitHub Live Telemetry Stats">
+  <defs>
+    <linearGradient id="sh-card" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A1122"/>
+      <stop offset="100%" stop-color="#060A15"/>
+    </linearGradient>
+    <filter id="sh-glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'SFMono-Regular', monospace; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+    @keyframes slideSheen {
+      0% { transform: translateX(0px); opacity: 0; }
+      18% { opacity: 0.75; }
+      82% { opacity: 0.75; }
+      100% { transform: translateX(118px); opacity: 0; }
+    }
+    .pulse { animation: pulseDot 2.4s ease-in-out infinite; }
+    .sheen { animation: slideSheen 3.8s ease-in-out infinite; }
+  </style>
+  
+  <g transform="translate(6, 10)">
+    <rect x="0" y="0" width="188" height="126" rx="14" fill="url(#sh-card)" stroke="#00F0FF" stroke-opacity="0.28" stroke-width="1.2"/>
+    <!-- Top Glowing Accent Rail -->
+    <rect x="16" y="0" width="64" height="2.6" rx="1.3" fill="#00F0FF" filter="url(#sh-glow)"/>
+    <!-- Pulsing Corner Beacon -->
+    <circle cx="170" cy="20" r="3.5" fill="#00F0FF" class="pulse" style="animation-delay:0s"/>
+    <!-- Label -->
+    <text x="18" y="24" fill="#94A3B8" font-size="9.5" font-weight="700" letter-spacing="1.0" class="mono">ORIGINAL STARS</text>
+    <!-- Main Big KPI Value -->
+    <text x="18" y="68" fill="#F8FAFC" font-size="31" font-weight="800" class="mono">118<tspan fill="#00F0FF" font-size="18" font-weight="700" dx="3">★</tspan></text>
+    <!-- Subtitle -->
+    <text x="18" y="90" fill="#CBD5E1" font-size="11.2" class="sans">oci-core 105★ 领跑</text>
+    <!-- Animated Energy Bar -->
+    <rect x="18" y="104" width="152" height="5" rx="2.5" fill="#111C33"/>
+    <rect x="18" y="104" width="131" height="5" rx="2.5" fill="#00F0FF" fill-opacity="0.85"/>
+    <rect x="18" y="104" width="28" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.7" class="sheen" style="animation-delay:0s"/>
+  </g>
+
+  <g transform="translate(206, 10)">
+    <rect x="0" y="0" width="188" height="126" rx="14" fill="url(#sh-card)" stroke="#10B981" stroke-opacity="0.28" stroke-width="1.2"/>
+    <!-- Top Glowing Accent Rail -->
+    <rect x="16" y="0" width="64" height="2.6" rx="1.3" fill="#10B981" filter="url(#sh-glow)"/>
+    <!-- Pulsing Corner Beacon -->
+    <circle cx="170" cy="20" r="3.5" fill="#10B981" class="pulse" style="animation-delay:0.6s"/>
+    <!-- Label -->
+    <text x="18" y="24" fill="#94A3B8" font-size="9.5" font-weight="700" letter-spacing="1.0" class="mono">RELEASE DOWNLOADS</text>
+    <!-- Main Big KPI Value -->
+    <text x="18" y="68" fill="#F8FAFC" font-size="31" font-weight="800" class="mono">1,399<tspan fill="#10B981" font-size="18" font-weight="700" dx="3">+</tspan></text>
+    <!-- Subtitle -->
+    <text x="18" y="90" fill="#CBD5E1" font-size="11.2" class="sans">46 个正式发行版本</text>
+    <!-- Animated Energy Bar -->
+    <rect x="18" y="104" width="152" height="5" rx="2.5" fill="#111C33"/>
+    <rect x="18" y="104" width="140" height="5" rx="2.5" fill="#10B981" fill-opacity="0.85"/>
+    <rect x="18" y="104" width="28" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.7" class="sheen" style="animation-delay:0.6s"/>
+  </g>
+
+  <g transform="translate(406, 10)">
+    <rect x="0" y="0" width="188" height="126" rx="14" fill="url(#sh-card)" stroke="#A78BFA" stroke-opacity="0.28" stroke-width="1.2"/>
+    <!-- Top Glowing Accent Rail -->
+    <rect x="16" y="0" width="64" height="2.6" rx="1.3" fill="#A78BFA" filter="url(#sh-glow)"/>
+    <!-- Pulsing Corner Beacon -->
+    <circle cx="170" cy="20" r="3.5" fill="#A78BFA" class="pulse" style="animation-delay:1.2s"/>
+    <!-- Label -->
+    <text x="18" y="24" fill="#94A3B8" font-size="9.5" font-weight="700" letter-spacing="1.0" class="mono">PUBLIC REPOS</text>
+    <!-- Main Big KPI Value -->
+    <text x="18" y="68" fill="#F8FAFC" font-size="31" font-weight="800" class="mono">67<tspan fill="#A78BFA" font-size="18" font-weight="700" dx="3"></tspan></text>
+    <!-- Subtitle -->
+    <text x="18" y="90" fill="#CBD5E1" font-size="11.2" class="sans">18 原创 · 49 精选</text>
+    <!-- Animated Energy Bar -->
+    <rect x="18" y="104" width="152" height="5" rx="2.5" fill="#111C33"/>
+    <rect x="18" y="104" width="112" height="5" rx="2.5" fill="#A78BFA" fill-opacity="0.85"/>
+    <rect x="18" y="104" width="28" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.7" class="sheen" style="animation-delay:1.2s"/>
+  </g>
+
+  <g transform="translate(606, 10)">
+    <rect x="0" y="0" width="188" height="126" rx="14" fill="url(#sh-card)" stroke="#F59E0B" stroke-opacity="0.28" stroke-width="1.2"/>
+    <!-- Top Glowing Accent Rail -->
+    <rect x="16" y="0" width="64" height="2.6" rx="1.3" fill="#F59E0B" filter="url(#sh-glow)"/>
+    <!-- Pulsing Corner Beacon -->
+    <circle cx="170" cy="20" r="3.5" fill="#F59E0B" class="pulse" style="animation-delay:1.8s"/>
+    <!-- Label -->
+    <text x="18" y="24" fill="#94A3B8" font-size="9.5" font-weight="700" letter-spacing="1.0" class="mono">YEAR CONTRIBUTIONS</text>
+    <!-- Main Big KPI Value -->
+    <text x="18" y="68" fill="#F8FAFC" font-size="31" font-weight="800" class="mono">226<tspan fill="#F59E0B" font-size="18" font-weight="700" dx="3"></tspan></text>
+    <!-- Subtitle -->
+    <text x="18" y="90" fill="#CBD5E1" font-size="11.2" class="sans">近一年 48 个活跃日</text>
+    <!-- Animated Energy Bar -->
+    <rect x="18" y="104" width="152" height="5" rx="2.5" fill="#111C33"/>
+    <rect x="18" y="104" width="119" height="5" rx="2.5" fill="#F59E0B" fill-opacity="0.85"/>
+    <rect x="18" y="104" width="28" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.7" class="sheen" style="animation-delay:1.8s"/>
+  </g>
+
+  <g transform="translate(806, 10)">
+    <rect x="0" y="0" width="188" height="126" rx="14" fill="url(#sh-card)" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.2"/>
+    <!-- Top Glowing Accent Rail -->
+    <rect x="16" y="0" width="64" height="2.6" rx="1.3" fill="#38BDF8" filter="url(#sh-glow)"/>
+    <!-- Pulsing Corner Beacon -->
+    <circle cx="170" cy="20" r="3.5" fill="#38BDF8" class="pulse" style="animation-delay:2.4s"/>
+    <!-- Label -->
+    <text x="18" y="24" fill="#94A3B8" font-size="9.5" font-weight="700" letter-spacing="1.0" class="mono">ORIGINAL CODEBASE</text>
+    <!-- Main Big KPI Value -->
+    <text x="18" y="68" fill="#F8FAFC" font-size="31" font-weight="800" class="mono">6.31<tspan fill="#38BDF8" font-size="18" font-weight="700" dx="3">MB</tspan></text>
+    <!-- Subtitle -->
+    <text x="18" y="90" fill="#CBD5E1" font-size="11.2" class="sans">2019 至今 · 7+ 年</text>
+    <!-- Animated Energy Bar -->
+    <rect x="18" y="104" width="152" height="5" rx="2.5" fill="#111C33"/>
+    <rect x="18" y="104" width="128" height="5" rx="2.5" fill="#38BDF8" fill-opacity="0.85"/>
+    <rect x="18" y="104" width="28" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.7" class="sheen" style="animation-delay:2.4s"/>
+  </g>
+</svg>

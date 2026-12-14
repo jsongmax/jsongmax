@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="244" viewBox="0 0 490 244" role="img" aria-label="trilium-nova">
+  <defs>
+    <linearGradient id="tnv-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091122"/>
+      <stop offset="100%" stop-color="#050914"/>
+    </linearGradient>
+    <radialGradient id="tnv-glow" cx="88%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="tnv-neon" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'SFMono-Regular', monospace; }
+    @keyframes beam-tnv {
+      0% { stroke-dashoffset: 1460; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes blink-tnv {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.2; }
+    }
+    @keyframes flow-tnv {
+      0% { stroke-dashoffset: 36; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .runner { stroke-dasharray: 110 1350; animation: beam-tnv 6.8s linear infinite; }
+    .blink { animation: blink-tnv 1.4s ease-in-out infinite; }
+    .flow { stroke-dasharray: 6 12; animation: flow-tnv 1.6s linear infinite; }
+  </style>
+
+  <!-- Card Frame -->
+  <rect x="2" y="2" width="486" height="240" rx="16" fill="url(#tnv-bg)" stroke="#F59E0B" stroke-opacity="0.3" stroke-width="1.2"/>
+  <rect x="2" y="2" width="486" height="240" rx="16" fill="url(#tnv-glow)"/>
+  <rect x="2" y="2" width="486" height="240" rx="16" fill="none" stroke="#F59E0B" stroke-width="1.8" stroke-linecap="round" class="runner" filter="url(#tnv-neon)"/>
+
+  <!-- Header Eyebrow -->
+  <g transform="translate(24, 20)">
+    <text x="0" y="13" fill="#F59E0B" font-size="9.5" font-weight="700" letter-spacing="1.1" class="mono">ANDROID CLIENT // 05</text>
+    <rect x="172" y="0" width="84" height="19" rx="9.5" fill="#451A03" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="214" y="12.5" text-anchor="middle" fill="#F8FAFC" font-size="9.5" font-weight="700" class="mono">v0.1.0</text>
+  </g>
+
+  <!-- Mini Animated Visual Icon (Top Right) -->
+  <g transform="translate(344, 16)">
+    
+      <rect width="126" height="74" rx="10" fill="#170E05" stroke="#F59E0B" stroke-opacity="0.5" stroke-width="1"/>
+      <rect x="12" y="10" width="38" height="54" rx="7" fill="#0B0F1A" stroke="#FB923C" stroke-width="1.2"/>
+      <rect x="18" y="18" width="26" height="5" rx="2" fill="#F59E0B" fill-opacity="0.8"/>
+      <rect x="18" y="28" width="20" height="4" rx="2" fill="#94A3B8" fill-opacity="0.5"/>
+      <rect x="18" y="36" width="24" height="4" rx="2" fill="#94A3B8" fill-opacity="0.35"/>
+      <rect x="18" y="48" width="26" height="10" rx="3" fill="#451A03" stroke="#F59E0B" stroke-width="0.8"/>
+      <path d="M 56 20 L 72 20 M 64 20 L 64 52 L 76 52 M 64 36 L 76 36" stroke="#F59E0B" stroke-opacity="0.7" stroke-width="1.3" fill="none"/>
+      <circle cx="80" cy="20" r="4" fill="#F59E0B" class="blink"/>
+      <circle cx="80" cy="36" r="3.5" fill="#FBBF24"/>
+      <circle cx="80" cy="52" r="3.5" fill="#34D399"/>
+      <text x="90" y="23" fill="#FDE68A" font-size="7.5" class="mono">Root</text>
+      <text x="90" y="39" fill="#CBD5E1" font-size="7.5" class="mono">Daily</text>
+      <text x="90" y="55" fill="#6EE7B7" font-size="7.5" class="mono">Cache</text>
+    
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="24" y="68" fill="#FFFFFF" font-size="25" font-weight="800" letter-spacing="0.4" class="sans">trilium-nova</text>
+  <text x="24" y="88" fill="#94A3B8" font-size="11.5" font-weight="600" class="sans">TriliumNext 现代 Android 知识客户端</text>
+
+  <!-- Stat Chips -->
+  <g transform="translate(24, 99)">
+    
+      <g transform="translate(0, 0)">
+        <rect width="98" height="22" rx="6" fill="#451A03" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1"/>
+        <text x="49" y="14.5" text-anchor="middle" fill="#F1F5F9" font-size="10.2" font-weight="700" class="mono">★ 2 Stars</text>
+      </g>
+      <g transform="translate(106, 0)">
+        <rect width="98" height="22" rx="6" fill="#451A03" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1"/>
+        <text x="49" y="14.5" text-anchor="middle" fill="#F1F5F9" font-size="10.2" font-weight="700" class="mono">Compose M3</text>
+      </g>
+      <g transform="translate(212, 0)">
+        <rect width="98" height="22" rx="6" fill="#451A03" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1"/>
+        <text x="49" y="14.5" text-anchor="middle" fill="#F1F5F9" font-size="10.2" font-weight="700" class="mono">ETAPI + 2FA</text>
+      </g>
+  </g>
+
+  <!-- Description -->
+  <text x="24" y="140" fill="#CBD5E1" font-size="11.4" class="sans">采用在线优先 + 本地缓存架构，基于 Kotlin 与 Jetpack Compose，</text>
+  <text x="24" y="156" fill="#94A3B8" font-size="11.2" class="sans">支持懒加载笔记树、日历笔记、加固 WebView 阅读与内联编辑。</text>
+
+  <!-- 2x2 Feature Pills -->
+  <g transform="translate(24, 167)">
+    
+      <g transform="translate(0, 0)">
+        <rect width="214" height="23" rx="6" fill="#0B1529" stroke="#1E3354" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.6" fill="#F59E0B"/>
+        <text x="19" y="15" fill="#E2E8F0" font-size="10.4" class="sans">ETAPI Token / 密码 + 2FA 登录</text>
+      </g>
+      <g transform="translate(222, 0)">
+        <rect width="214" height="23" rx="6" fill="#0B1529" stroke="#1E3354" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.6" fill="#F59E0B"/>
+        <text x="19" y="15" fill="#E2E8F0" font-size="10.4" class="sans">Room 本地离线缓存 &amp; 懒加载树</text>
+      </g>
+      <g transform="translate(0, 29)">
+        <rect width="214" height="23" rx="6" fill="#0B1529" stroke="#1E3354" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.6" fill="#F59E0B"/>
+        <text x="19" y="15" fill="#E2E8F0" font-size="10.4" class="sans">Android Keystore 加密存储</text>
+      </g>
+      <g transform="translate(222, 29)">
+        <rect width="214" height="23" rx="6" fill="#0B1529" stroke="#1E3354" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.6" fill="#F59E0B"/>
+        <text x="19" y="15" fill="#E2E8F0" font-size="10.4" class="sans">Material 3 双主题 &amp; 中英切换</text>
+      </g>
+  </g>
+
+  <!-- Footer -->
+  <text x="24" y="233" fill="#F59E0B" font-size="9.5" font-weight="700" class="mono">KOTLIN 100.0% · JETPACK COMPOSE</text>
+  <text x="466" y="233" text-anchor="end" fill="#64748B" font-size="9.5" font-weight="700" class="mono">VIEW PROJECT ↗</text>
+</svg>

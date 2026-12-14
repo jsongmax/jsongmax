@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="244" viewBox="0 0 490 244" role="img" aria-label="instaDeck">
+  <defs>
+    <linearGradient id="idck-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091122"/>
+      <stop offset="100%" stop-color="#050914"/>
+    </linearGradient>
+    <radialGradient id="idck-glow" cx="88%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="idck-neon" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'SFMono-Regular', monospace; }
+    @keyframes beam-idck {
+      0% { stroke-dashoffset: 1460; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes blink-idck {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0.2; }
+    }
+    @keyframes flow-idck {
+      0% { stroke-dashoffset: 36; }
+      100% { stroke-dashoffset: 0; }
+    }
+    .runner { stroke-dasharray: 110 1350; animation: beam-idck 6.8s linear infinite; }
+    .blink { animation: blink-idck 1.4s ease-in-out infinite; }
+    .flow { stroke-dasharray: 6 12; animation: flow-idck 1.6s linear infinite; }
+  </style>
+
+  <!-- Card Frame -->
+  <rect x="2" y="2" width="486" height="240" rx="16" fill="url(#idck-bg)" stroke="#06B6D4" stroke-opacity="0.3" stroke-width="1.2"/>
+  <rect x="2" y="2" width="486" height="240" rx="16" fill="url(#idck-glow)"/>
+  <rect x="2" y="2" width="486" height="240" rx="16" fill="none" stroke="#06B6D4" stroke-width="1.8" stroke-linecap="round" class="runner" filter="url(#idck-neon)"/>
+
+  <!-- Header Eyebrow -->
+  <g transform="translate(24, 20)">
+    <text x="0" y="13" fill="#06B6D4" font-size="9.5" font-weight="700" letter-spacing="1.1" class="mono">CLOUD PANEL // 02</text>
+    <rect x="172" y="0" width="84" height="19" rx="9.5" fill="#082F49" stroke="#06B6D4" stroke-opacity="0.55" stroke-width="1"/>
+    <text x="214" y="12.5" text-anchor="middle" fill="#F8FAFC" font-size="9.5" font-weight="700" class="mono">v2.1.0</text>
+  </g>
+
+  <!-- Mini Animated Visual Icon (Top Right) -->
+  <g transform="translate(344, 16)">
+    
+      <rect width="126" height="74" rx="10" fill="#040A16" stroke="#06B6D4" stroke-opacity="0.45" stroke-width="1"/>
+      <rect width="126" height="16" rx="10" fill="#0B1E33"/>
+      <rect y="8" width="126" height="8" fill="#0B1E33"/>
+      <circle cx="11" cy="8" r="2.2" fill="#F43F5E"/>
+      <circle cx="19" cy="8" r="2.2" fill="#F59E0B"/>
+      <circle cx="27" cy="8" r="2.2" fill="#10B981"/>
+      <text x="40" y="11" fill="#7DD3FC" font-size="7.5" class="mono">web-tty x3</text>
+      <text x="10" y="31" fill="#10B981" font-size="8.5" class="mono">$ ssh node-01</text>
+      <text x="10" y="44" fill="#94A3B8" font-size="8" class="mono">port:443 [OK]</text>
+      <text x="10" y="57" fill="#38BDF8" font-size="8" class="mono">snap:synced</text>
+      <rect x="74" y="50" width="6" height="9" fill="#06B6D4" class="blink"/>
+      <circle cx="112" cy="30" r="3" fill="#10B981" class="blink"/>
+      <circle cx="112" cy="43" r="3" fill="#06B6D4"/>
+      <circle cx="112" cy="56" r="3" fill="#38BDF8"/>
+    
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="24" y="68" fill="#FFFFFF" font-size="25" font-weight="800" letter-spacing="0.4" class="sans">instaDeck</text>
+  <text x="24" y="88" fill="#94A3B8" font-size="11.5" font-weight="600" class="sans">InstaBox 多账号自托管控制面板</text>
+
+  <!-- Stat Chips -->
+  <g transform="translate(24, 99)">
+    
+      <g transform="translate(0, 0)">
+        <rect width="98" height="22" rx="6" fill="#082F49" stroke="#06B6D4" stroke-opacity="0.45" stroke-width="1"/>
+        <text x="49" y="14.5" text-anchor="middle" fill="#F1F5F9" font-size="10.2" font-weight="700" class="mono">★ 1 Star</text>
+      </g>
+      <g transform="translate(106, 0)">
+        <rect width="98" height="22" rx="6" fill="#082F49" stroke="#06B6D4" stroke-opacity="0.45" stroke-width="1"/>
+        <text x="49" y="14.5" text-anchor="middle" fill="#F1F5F9" font-size="10.2" font-weight="700" class="mono">↓ 33 DL</text>
+      </g>
+      <g transform="translate(212, 0)">
+        <rect width="98" height="22" rx="6" fill="#082F49" stroke="#06B6D4" stroke-opacity="0.45" stroke-width="1"/>
+        <text x="49" y="14.5" text-anchor="middle" fill="#F1F5F9" font-size="10.2" font-weight="700" class="mono">Go + React</text>
+      </g>
+  </g>
+
+  <!-- Description -->
+  <text x="24" y="140" fill="#CBD5E1" font-size="11.4" class="sans">单页统一管理多账号云端 Linux 机器，单账号异常隔离，</text>
+  <text x="24" y="156" fill="#94A3B8" font-size="11.2" class="sans">内置多窗口网页终端、远程图形桌面与零配置网页向导。</text>
+
+  <!-- 2x2 Feature Pills -->
+  <g transform="translate(24, 167)">
+    
+      <g transform="translate(0, 0)">
+        <rect width="214" height="23" rx="6" fill="#0B1529" stroke="#1E3354" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.6" fill="#06B6D4"/>
+        <text x="19" y="15" fill="#E2E8F0" font-size="10.4" class="sans">多窗口 Web Terminal &amp; 桌面</text>
+      </g>
+      <g transform="translate(222, 0)">
+        <rect width="214" height="23" rx="6" fill="#0B1529" stroke="#1E3354" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.6" fill="#06B6D4"/>
+        <text x="19" y="15" fill="#E2E8F0" font-size="10.4" class="sans">20 GiB 文件管理 &amp; 跨号快照</text>
+      </g>
+      <g transform="translate(0, 29)">
+        <rect width="214" height="23" rx="6" fill="#0B1529" stroke="#1E3354" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.6" fill="#06B6D4"/>
+        <text x="19" y="15" fill="#E2E8F0" font-size="10.4" class="sans">HTTP/TCP 端口令牌轮换</text>
+      </g>
+      <g transform="translate(222, 29)">
+        <rect width="214" height="23" rx="6" fill="#0B1529" stroke="#1E3354" stroke-width="1"/>
+        <circle cx="10" cy="11.5" r="2.6" fill="#06B6D4"/>
+        <text x="19" y="15" fill="#E2E8F0" font-size="10.4" class="sans">TOTP 2FA &amp; Webhook 告警</text>
+      </g>
+  </g>
+
+  <!-- Footer -->
+  <text x="24" y="233" fill="#06B6D4" font-size="9.5" font-weight="700" class="mono">GO 60.5% · TYPESCRIPT 35.3% · DOCKER</text>
+  <text x="466" y="233" text-anchor="end" fill="#64748B" font-size="9.5" font-weight="700" class="mono">VIEW PROJECT ↗</text>
+</svg>
