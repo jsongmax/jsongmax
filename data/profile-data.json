@@ -15,7 +15,7 @@
     "blog": "https://jsongmax.github.io/"
   },
   "totals": {
-    "stars": 118,
+    "stars": 119,
     "forks": 12,
     "downloads": 1403,
     "releases": 46,
@@ -1980,36 +1980,13 @@
     ]
   },
   "repos": {
-    "jsongmax": {
-      "name": "jsongmax",
-      "description": "Config files for my GitHub profile.",
-      "html_url": "https://github.com/jsongmax/jsongmax",
-      "homepage": "https://github.com/jsongmax",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "open_issues": 0,
-      "topics": [
-        "config",
-        "github-config"
-      ],
-      "pushed_at": "2026-12-16T20:43:52Z",
-      "created_at": "2022-10-19T09:39:40Z",
-      "size": 84,
-      "languages": {
-        "JavaScript": 90461
-      },
-      "latest_release": null,
-      "release_count": 0,
-      "downloads": 0
-    },
     "oci-core": {
       "name": "oci-core",
       "description": "自托管的 Oracle Cloud 多账号管理面板 · 单二进制 · 容量监控与守候 | Self-hosted multi-account control panel for Oracle Cloud",
       "html_url": "https://github.com/jsongmax/oci-core",
       "homepage": "",
       "language": "Go",
-      "stars": 105,
+      "stars": 106,
       "forks": 9,
       "open_issues": 1,
       "topics": [
@@ -2037,6 +2014,29 @@
       "latest_release": "v0.8.0",
       "release_count": 36,
       "downloads": 1165
+    },
+    "jsongmax": {
+      "name": "jsongmax",
+      "description": "Config files for my GitHub profile.",
+      "html_url": "https://github.com/jsongmax/jsongmax",
+      "homepage": "https://github.com/jsongmax",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "topics": [
+        "config",
+        "github-config"
+      ],
+      "pushed_at": "2026-12-17T04:27:46Z",
+      "created_at": "2022-10-19T09:39:40Z",
+      "size": 97,
+      "languages": {
+        "JavaScript": 90461
+      },
+      "latest_release": null,
+      "release_count": 0,
+      "downloads": 0
     },
     "instaDeck": {
       "name": "instaDeck",

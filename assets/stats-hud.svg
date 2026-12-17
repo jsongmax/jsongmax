@@ -35,9 +35,9 @@
     <!-- Label -->
     <text x="18" y="24" fill="#94A3B8" font-size="9.5" font-weight="700" letter-spacing="1.0" class="mono">ORIGINAL STARS</text>
     <!-- Main Big KPI Value -->
-    <text x="18" y="68" fill="#F8FAFC" font-size="31" font-weight="800" class="mono">118<tspan fill="#00F0FF" font-size="18" font-weight="700" dx="3">★</tspan></text>
+    <text x="18" y="68" fill="#F8FAFC" font-size="31" font-weight="800" class="mono">119<tspan fill="#00F0FF" font-size="18" font-weight="700" dx="3">★</tspan></text>
     <!-- Subtitle -->
-    <text x="18" y="90" fill="#CBD5E1" font-size="11.2" class="sans">oci-core 105★ 领跑</text>
+    <text x="18" y="90" fill="#CBD5E1" font-size="11.2" class="sans">oci-core 106★ 领跑</text>
     <!-- Animated Energy Bar -->
     <rect x="18" y="104" width="152" height="5" rx="2.5" fill="#111C33"/>
     <rect x="18" y="104" width="131" height="5" rx="2.5" fill="#00F0FF" fill-opacity="0.85"/>

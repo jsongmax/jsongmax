@@ -73,7 +73,7 @@
     <!-- Live Metric Chips -->
     <g transform="translate(0, 78)">
       <rect x="0" y="0" width="108" height="26" rx="7" fill="#1A1609" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="1"/>
-      <text x="54" y="17" text-anchor="middle" fill="#FDE68A" font-size="11.5" font-weight="700" class="mono">★ 105 Stars</text>
+      <text x="54" y="17" text-anchor="middle" fill="#FDE68A" font-size="11.5" font-weight="700" class="mono">★ 106 Stars</text>
 
       <rect x="118" y="0" width="96" height="26" rx="7" fill="#0A1B2E" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
       <text x="166" y="17" text-anchor="middle" fill="#BAE6FD" font-size="11.5" font-weight="700" class="mono">⑂ 9 Forks</text>
