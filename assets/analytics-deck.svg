@@ -513,6 +513,7 @@
     <rect x="964.0" y="99.0" width="6.8" height="8.8" rx="1.8" fill="#0D1729"/>
     <rect x="964.0" y="110.5" width="6.8" height="8.8" rx="1.8" fill="#0D1729"/>
     <rect x="964.0" y="122.0" width="6.8" height="8.8" rx="1.8" fill="#0D1729"/>
+    <rect x="964.0" y="133.5" width="6.8" height="8.8" rx="1.8" fill="#0D1729"/>
     <rect x="492" y="72" width="52" height="88" fill="url(#ad-radar-sweep)" class="heat-beam"/>
   </g>
 
