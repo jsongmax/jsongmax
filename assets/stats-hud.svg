@@ -91,7 +91,7 @@
     <!-- Main Big KPI Value -->
     <text x="18" y="68" fill="#F8FAFC" font-size="31" font-weight="800" class="mono">228<tspan fill="#F59E0B" font-size="18" font-weight="700" dx="3"></tspan></text>
     <!-- Subtitle -->
-    <text x="18" y="90" fill="#CBD5E1" font-size="11.2" class="sans">近一年 48 个活跃日</text>
+    <text x="18" y="90" fill="#CBD5E1" font-size="11.2" class="sans">近一年 47 个活跃日</text>
     <!-- Animated Energy Bar -->
     <rect x="18" y="104" width="152" height="5" rx="2.5" fill="#111C33"/>
     <rect x="18" y="104" width="119" height="5" rx="2.5" fill="#F59E0B" fill-opacity="0.85"/>
