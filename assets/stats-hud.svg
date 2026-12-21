@@ -89,7 +89,7 @@
     <!-- Label -->
     <text x="18" y="24" fill="#94A3B8" font-size="9.5" font-weight="700" letter-spacing="1.0" class="mono">YEAR CONTRIBUTIONS</text>
     <!-- Main Big KPI Value -->
-    <text x="18" y="68" fill="#F8FAFC" font-size="31" font-weight="800" class="mono">228<tspan fill="#F59E0B" font-size="18" font-weight="700" dx="3"></tspan></text>
+    <text x="18" y="68" fill="#F8FAFC" font-size="31" font-weight="800" class="mono">227<tspan fill="#F59E0B" font-size="18" font-weight="700" dx="3"></tspan></text>
     <!-- Subtitle -->
     <text x="18" y="90" fill="#CBD5E1" font-size="11.2" class="sans">近一年 47 个活跃日</text>
     <!-- Animated Energy Bar -->
