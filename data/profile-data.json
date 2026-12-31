@@ -17,21 +17,21 @@
   "totals": {
     "stars": 119,
     "forks": 12,
-    "downloads": 1415,
-    "releases": 46,
-    "codeBytes": 6710289,
+    "downloads": 1424,
+    "releases": 47,
+    "codeBytes": 6713701,
     "codeMB": 6.4
   },
   "languages": [
     {
       "name": "Go",
-      "bytes": 2547806,
+      "bytes": 2549771,
       "pct": 38,
       "color": "#00ADD8"
     },
     {
       "name": "TypeScript",
-      "bytes": 2061654,
+      "bytes": 2062943,
       "pct": 30.7,
       "color": "#38BDF8"
     },
@@ -43,7 +43,7 @@
     },
     {
       "name": "Vue",
-      "bytes": 734545,
+      "bytes": 734703,
       "pct": 10.9,
       "color": "#34D399"
     },
@@ -79,8 +79,8 @@
     }
   ],
   "contributions": {
-    "totalLastYear": 227,
-    "activeDays": 47,
+    "totalLastYear": 231,
+    "activeDays": 48,
     "days": [
       {
         "date": "2025-12-28",
@@ -1924,8 +1924,8 @@
       },
       {
         "date": "2026-12-31",
-        "level": 0,
-        "count": 0
+        "level": 1,
+        "count": 4
       }
     ],
     "monthlySeries": [
@@ -1975,7 +1975,7 @@
       },
       {
         "month": "2026-12",
-        "score": 34
+        "score": 38
       }
     ]
   },
@@ -1988,7 +1988,7 @@
       "language": "Go",
       "stars": 106,
       "forks": 9,
-      "open_issues": 3,
+      "open_issues": 1,
       "topics": [
         "control-panel",
         "dashboard",
@@ -1999,21 +1999,21 @@
         "typescript",
         "vue3"
       ],
-      "pushed_at": "2026-12-14T00:40:27Z",
+      "pushed_at": "2026-12-31T06:43:26Z",
       "created_at": "2026-08-20T02:03:30Z",
-      "size": 9773,
+      "size": 9987,
       "languages": {
-        "Go": 1766499,
-        "Vue": 732009,
-        "TypeScript": 586758,
+        "Go": 1768464,
+        "Vue": 732167,
+        "TypeScript": 588047,
         "CSS": 22287,
         "Dockerfile": 4017,
         "JavaScript": 1038,
         "HTML": 957
       },
-      "latest_release": "v0.8.0",
-      "release_count": 36,
-      "downloads": 1174
+      "latest_release": "v0.8.1",
+      "release_count": 37,
+      "downloads": 1183
     },
     "jsongmax": {
       "name": "jsongmax",
@@ -2028,9 +2028,9 @@
         "config",
         "github-config"
       ],
-      "pushed_at": "2026-12-30T18:58:35Z",
+      "pushed_at": "2026-12-31T04:49:50Z",
       "created_at": "2022-10-19T09:39:40Z",
-      "size": 322,
+      "size": 335,
       "languages": {
         "JavaScript": 90461
       },

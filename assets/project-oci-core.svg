@@ -61,7 +61,7 @@
 
     <rect x="164" y="0" width="114" height="24" rx="12" fill="#064E3B" stroke="#10B981" stroke-opacity="0.6" stroke-width="1"/>
     <circle cx="178" cy="12" r="3.5" fill="#34D399" class="pulse-ring"/>
-    <text x="188" y="15.5" fill="#6EE7B7" font-size="10.5" font-weight="700" class="mono">LIVE v0.8.0</text>
+    <text x="188" y="15.5" fill="#6EE7B7" font-size="10.5" font-weight="700" class="mono">LIVE v0.8.1</text>
 
     <rect x="288" y="0" width="136" height="24" rx="12" fill="#1E1B4B" stroke="#818CF8" stroke-opacity="0.5" stroke-width="1"/>
     <text x="356" y="15.5" text-anchor="middle" fill="#C7D2FE" font-size="10" font-weight="600" class="mono">ONLINE DEMO READY</text>
@@ -79,10 +79,10 @@
       <text x="166" y="17" text-anchor="middle" fill="#BAE6FD" font-size="11.5" font-weight="700" class="mono">⑂ 9 Forks</text>
 
       <rect x="224" y="0" width="132" height="26" rx="7" fill="#06201B" stroke="#10B981" stroke-opacity="0.5" stroke-width="1"/>
-      <text x="290" y="17" text-anchor="middle" fill="#6EE7B7" font-size="11.5" font-weight="700" class="mono">↓ 1,174+ DL</text>
+      <text x="290" y="17" text-anchor="middle" fill="#6EE7B7" font-size="11.5" font-weight="700" class="mono">↓ 1,183+ DL</text>
 
       <rect x="366" y="0" width="124" height="26" rx="7" fill="#18122E" stroke="#A78BFA" stroke-opacity="0.5" stroke-width="1"/>
-      <text x="428" y="17" text-anchor="middle" fill="#DDD6FE" font-size="11.5" font-weight="700" class="mono">◈ 36 Releases</text>
+      <text x="428" y="17" text-anchor="middle" fill="#DDD6FE" font-size="11.5" font-weight="700" class="mono">◈ 37 Releases</text>
     </g>
 
     <!-- Concise Value Pitch -->
@@ -131,7 +131,7 @@
       <rect x="423" y="0" width="101" height="6" rx="3" fill="#38BDF8"/>
       <text x="0" y="21" fill="#7DD3FC" font-size="10.5" font-weight="600" class="mono">Go 56.7%</text>
       <text x="86" y="21" fill="#6EE7B7" font-size="10.5" font-weight="600" class="mono">Vue 3 23.5%</text>
-      <text x="192" y="21" fill="#93C5FD" font-size="10.5" font-weight="600" class="mono">TypeScript 18.8%</text>
+      <text x="192" y="21" fill="#93C5FD" font-size="10.5" font-weight="600" class="mono">TypeScript 18.9%</text>
       <text x="524" y="21" text-anchor="end" fill="#00F0FF" font-size="10.5" font-weight="700" class="mono">OPEN REPOSITORY ↗</text>
     </g>
   </g>
