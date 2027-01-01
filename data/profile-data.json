@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31",
+  "generatedAt": "2027-01-01",
   "user": {
     "login": "jsongmax",
     "name": "Json Mar",
@@ -11,13 +11,13 @@
     "following": 10,
     "created_at": "2019-08-20T09:01:28Z",
     "joinedYear": 2019,
-    "yearsOnGitHub": 7,
+    "yearsOnGitHub": 8,
     "blog": "https://jsongmax.github.io/"
   },
   "totals": {
     "stars": 119,
     "forks": 12,
-    "downloads": 1424,
+    "downloads": 1427,
     "releases": 47,
     "codeBytes": 6713701,
     "codeMB": 6.4
@@ -1926,13 +1926,14 @@
         "date": "2026-12-31",
         "level": 1,
         "count": 4
+      },
+      {
+        "date": "2027-01-01",
+        "level": 0,
+        "count": 0
       }
     ],
     "monthlySeries": [
-      {
-        "month": "2026-01",
-        "score": 1
-      },
       {
         "month": "2026-02",
         "score": 2
@@ -1976,6 +1977,10 @@
       {
         "month": "2026-12",
         "score": 38
+      },
+      {
+        "month": "2027-01",
+        "score": 0
       }
     ]
   },
@@ -2013,7 +2018,7 @@
       },
       "latest_release": "v0.8.1",
       "release_count": 37,
-      "downloads": 1183
+      "downloads": 1186
     },
     "jsongmax": {
       "name": "jsongmax",
@@ -2028,9 +2033,9 @@
         "config",
         "github-config"
       ],
-      "pushed_at": "2026-12-31T04:49:50Z",
+      "pushed_at": "2026-12-31T19:26:50Z",
       "created_at": "2022-10-19T09:39:40Z",
-      "size": 335,
+      "size": 353,
       "languages": {
         "JavaScript": 90461
       },

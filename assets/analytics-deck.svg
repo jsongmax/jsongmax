@@ -513,6 +513,7 @@
     <rect x="964.0" y="99.0" width="6.8" height="8.8" rx="1.8" fill="#0D1729"/>
     <rect x="964.0" y="110.5" width="6.8" height="8.8" rx="1.8" fill="#0D1729"/>
     <rect x="964.0" y="122.0" width="6.8" height="8.8" rx="1.8" fill="#0E445A"/>
+    <rect x="964.0" y="133.5" width="6.8" height="8.8" rx="1.8" fill="#0D1729"/>
     <rect x="492" y="72" width="52" height="88" fill="url(#ad-radar-sweep)" class="heat-beam"/>
   </g>
 
@@ -522,32 +523,32 @@
   <line x1="496" y1="252" x2="972" y2="252" stroke="#13233E" stroke-width="1" stroke-dasharray="3 5"/>
   <line x1="496" y1="278" x2="972" y2="278" stroke="#1E3A5F" stroke-width="1"/>
 
-  <path d="M 498 274 C 519.5 274, 519.5 274, 540.9 274 C 562.3 274, 562.3 269.9, 583.8 269.9 C 605.3 269.9, 605.3 274, 626.7 274 C 648.2 274, 648.2 274, 669.6 274 C 691.0 274, 691.0 274, 712.5 274 C 734.0 274, 734.0 274, 755.5 274 C 777.0 274, 777.0 239.5, 798.4 239.5 C 819.8 239.5, 819.8 265.8, 841.3 265.8 C 862.8 265.8, 862.8 204, 884.2 204 C 905.7 204, 905.7 224.3, 927.1 224.3 C 948.5 224.3, 948.5 239.5, 970 239.5 L 970 278 L 498 278 Z" fill="url(#ad-wave-area)"/>
-  <path d="M 498 274 C 519.5 274, 519.5 274, 540.9 274 C 562.3 274, 562.3 269.9, 583.8 269.9 C 605.3 269.9, 605.3 274, 626.7 274 C 648.2 274, 648.2 274, 669.6 274 C 691.0 274, 691.0 274, 712.5 274 C 734.0 274, 734.0 274, 755.5 274 C 777.0 274, 777.0 239.5, 798.4 239.5 C 819.8 239.5, 819.8 265.8, 841.3 265.8 C 862.8 265.8, 862.8 204, 884.2 204 C 905.7 204, 905.7 224.3, 927.1 224.3 C 948.5 224.3, 948.5 239.5, 970 239.5" fill="none" stroke="url(#ad-wave-stroke)" stroke-width="2.4" stroke-linecap="round"/>
-  <path d="M 498 274 C 519.5 274, 519.5 274, 540.9 274 C 562.3 274, 562.3 269.9, 583.8 269.9 C 605.3 269.9, 605.3 274, 626.7 274 C 648.2 274, 648.2 274, 669.6 274 C 691.0 274, 691.0 274, 712.5 274 C 734.0 274, 734.0 274, 755.5 274 C 777.0 274, 777.0 239.5, 798.4 239.5 C 819.8 239.5, 819.8 265.8, 841.3 265.8 C 862.8 265.8, 862.8 204, 884.2 204 C 905.7 204, 905.7 224.3, 927.1 224.3 C 948.5 224.3, 948.5 239.5, 970 239.5" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" class="wave-pulse" filter="url(#ad-line-glow)"/>
+  <path d="M 498 274 C 519.5 274, 519.5 269.9, 540.9 269.9 C 562.3 269.9, 562.3 274, 583.8 274 C 605.3 274, 605.3 274, 626.7 274 C 648.2 274, 648.2 274, 669.6 274 C 691.0 274, 691.0 274, 712.5 274 C 734.0 274, 734.0 239.5, 755.5 239.5 C 777.0 239.5, 777.0 265.8, 798.4 265.8 C 819.8 265.8, 819.8 204, 841.3 204 C 862.8 204, 862.8 224.3, 884.2 224.3 C 905.7 224.3, 905.7 239.5, 927.1 239.5 C 948.5 239.5, 948.5 274, 970 274 L 970 278 L 498 278 Z" fill="url(#ad-wave-area)"/>
+  <path d="M 498 274 C 519.5 274, 519.5 269.9, 540.9 269.9 C 562.3 269.9, 562.3 274, 583.8 274 C 605.3 274, 605.3 274, 626.7 274 C 648.2 274, 648.2 274, 669.6 274 C 691.0 274, 691.0 274, 712.5 274 C 734.0 274, 734.0 239.5, 755.5 239.5 C 777.0 239.5, 777.0 265.8, 798.4 265.8 C 819.8 265.8, 819.8 204, 841.3 204 C 862.8 204, 862.8 224.3, 884.2 224.3 C 905.7 224.3, 905.7 239.5, 927.1 239.5 C 948.5 239.5, 948.5 274, 970 274" fill="none" stroke="url(#ad-wave-stroke)" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M 498 274 C 519.5 274, 519.5 269.9, 540.9 269.9 C 562.3 269.9, 562.3 274, 583.8 274 C 605.3 274, 605.3 274, 626.7 274 C 648.2 274, 648.2 274, 669.6 274 C 691.0 274, 691.0 274, 712.5 274 C 734.0 274, 734.0 239.5, 755.5 239.5 C 777.0 239.5, 777.0 265.8, 798.4 265.8 C 819.8 265.8, 819.8 204, 841.3 204 C 862.8 204, 862.8 224.3, 884.2 224.3 C 905.7 224.3, 905.7 239.5, 927.1 239.5 C 948.5 239.5, 948.5 274, 970 274" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" class="wave-pulse" filter="url(#ad-line-glow)"/>
   
       <circle cx="498" cy="274" r="2.6" fill="#00F0FF"/>
-      <text x="498" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">01M</text>
-      <circle cx="540.9" cy="274" r="2.6" fill="#00F0FF"/>
-      <text x="540.9" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">02M</text>
-      <circle cx="583.8" cy="269.9" r="2.6" fill="#00F0FF"/>
-      <text x="583.8" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">03M</text>
+      <text x="498" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">02M</text>
+      <circle cx="540.9" cy="269.9" r="2.6" fill="#00F0FF"/>
+      <text x="540.9" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">03M</text>
+      <circle cx="583.8" cy="274" r="2.6" fill="#00F0FF"/>
+      <text x="583.8" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">04M</text>
       <circle cx="626.7" cy="274" r="2.6" fill="#00F0FF"/>
-      <text x="626.7" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">04M</text>
+      <text x="626.7" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">05M</text>
       <circle cx="669.6" cy="274" r="2.6" fill="#00F0FF"/>
-      <text x="669.6" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">05M</text>
+      <text x="669.6" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">06M</text>
       <circle cx="712.5" cy="274" r="2.6" fill="#00F0FF"/>
-      <text x="712.5" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">06M</text>
-      <circle cx="755.5" cy="274" r="2.6" fill="#00F0FF"/>
-      <text x="755.5" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">07M</text>
-      <circle cx="798.4" cy="239.5" r="2.6" fill="#00F0FF"/>
-      <text x="798.4" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">08M</text>
-      <circle cx="841.3" cy="265.8" r="2.6" fill="#00F0FF"/>
-      <text x="841.3" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">09M</text>
-      <circle cx="884.2" cy="204" r="2.6" fill="#00F0FF"/>
-      <text x="884.2" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">10M</text>
-      <circle cx="927.1" cy="224.3" r="2.6" fill="#00F0FF"/>
-      <text x="927.1" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">11M</text>
-      <circle cx="970" cy="239.5" r="4" fill="#10B981"/>
-      <text x="970" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">12M</text>
+      <text x="712.5" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">07M</text>
+      <circle cx="755.5" cy="239.5" r="2.6" fill="#00F0FF"/>
+      <text x="755.5" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">08M</text>
+      <circle cx="798.4" cy="265.8" r="2.6" fill="#00F0FF"/>
+      <text x="798.4" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">09M</text>
+      <circle cx="841.3" cy="204" r="2.6" fill="#00F0FF"/>
+      <text x="841.3" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">10M</text>
+      <circle cx="884.2" cy="224.3" r="2.6" fill="#00F0FF"/>
+      <text x="884.2" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">11M</text>
+      <circle cx="927.1" cy="239.5" r="2.6" fill="#00F0FF"/>
+      <text x="927.1" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">12M</text>
+      <circle cx="970" cy="274" r="4" fill="#10B981"/>
+      <text x="970" y="295" text-anchor="middle" fill="#64748B" font-size="8.5" class="mono">01M</text>
 </svg>
