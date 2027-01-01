@@ -17,7 +17,7 @@
   "totals": {
     "stars": 119,
     "forks": 12,
-    "downloads": 1427,
+    "downloads": 1430,
     "releases": 47,
     "codeBytes": 6713701,
     "codeMB": 6.4
@@ -2018,7 +2018,7 @@
       },
       "latest_release": "v0.8.1",
       "release_count": 37,
-      "downloads": 1186
+      "downloads": 1189
     },
     "jsongmax": {
       "name": "jsongmax",
@@ -2033,9 +2033,9 @@
         "config",
         "github-config"
       ],
-      "pushed_at": "2026-12-31T19:26:50Z",
+      "pushed_at": "2027-01-01T05:06:47Z",
       "created_at": "2022-10-19T09:39:40Z",
-      "size": 353,
+      "size": 373,
       "languages": {
         "JavaScript": 90461
       },
